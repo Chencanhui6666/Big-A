@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshotId": "2026-11-05T154908+0800",
-    "asOf": "2026-11-05T15:49:08+08:00",
-    "tradeDate": "2026-11-05",
+    "snapshotId": "2026-11-09T154234+0800",
+    "asOf": "2026-11-09T15:42:34+08:00",
+    "tradeDate": "2026-11-09",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-05T15:41:46+08:00"
+    "capturedAt": "2026-11-09T15:41:54+08:00"
   },
   "summary": {
     "total": 109,
@@ -16,6 +16,78 @@
     "duplicateRate": 0
   },
   "events": [
+    {
+      "id": "lb-news-298067700",
+      "time": "22:37",
+      "level": "B",
+      "source": "Tip Ranks",
+      "title": "深圳控股通过物业转让重组关联交易，并终止开发协议",
+      "summary": "深圳控股（港股代码：0604）通过资产转让解决了控股股东深业集团所欠的 1.1318 亿元人民币债务，抵消了股东贷款。这使得总关联交易金额达到约 1.4358 亿元人民币，需报告但免于股东批准。此外，深圳控股在中山万科退出其在深业万盛的股份后，终止了与中山万科的开发协议，简化了其关联方结构",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "600641"
+      ],
+      "url": "https://www.tipranks.com/news/company-announcements/shenzhen-investment-restructures-connected-deals-via-property-transfer-and-ends-development-pact"
+    },
+    {
+      "id": "lb-news-283601189",
+      "time": "13:13",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股半导体产业链持续拉升，路维光电 20cm 涨停，先导基电午后封板，和林微纳、欧莱新材涨超 10%，燕东微、清溢光电、天岳先进涨超 6%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "600641"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3092312"
+    },
+    {
+      "id": "lb-news-275280346",
+      "time": "15:37",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "台达电 1 月销售额 496.8 亿元台币，同比增长 32.9%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "600641"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3052156"
+    },
+    {
+      "id": "lb-news-279197328",
+      "time": "11:30",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "3 月 16 日午间收评：沪指半日跌 0.71%，存储芯片、海洋经济概念逆势走强",
+      "summary": "市场早间震荡调整，沪指、深成指盘中均跌超 1%。海洋经济概念逆势走强，东方海洋、尤夫股份、神开股份等多股涨停。存储芯片板块再度大涨，朗科科技、太极实业等涨停，佰维存储涨超 8% 创新高。贵金属板块下挫，山金国际、西部黄金跌超 7%。午间收盘沪指跌 0.71%，深成指跌 0.7%，创业板涨 0.18%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "002086"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3070567"
+    },
     {
       "id": "lb-news-266479295",
       "time": "13:04",
@@ -27,170 +99,100 @@
         "新闻"
       ],
       "relatedThemes": [
-        "包装食品和肉类"
+        "高换手主板"
       ],
       "relatedStocks": [
-        "002696"
+        "002086"
       ],
-      "url": "https://longbridge.com/news/266479295"
+      "url": "https://wallstreetcn.com/livenews/3006953"
     },
     {
-      "id": "lb-news-263108368",
-      "time": "21:45",
+      "id": "lb-news-266460986",
+      "time": "09:29",
       "level": "B",
-      "source": "智通财经",
-      "title": "百洋股份发布前三季度业绩，归母净利润 3612.8 万元，同比增长 218.12%",
-      "summary": "智通财经 APP 讯，百洋股份发布 2025 年三季度报告，前三季度，公司实现营业收入 29.52 亿元，同比增长 38.77%。归属于上市公司股东的净利润 3612.8 万元，同比增长 218.12%。归属于上市公司股东的扣除非经常性损益的净利润 2756.31 万元，同比增长 190.78%。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "包装食品和肉类"
-      ],
-      "relatedStocks": [
-        "002696"
-      ],
-      "url": "https://longbridge.com/news/263108368"
-    },
-    {
-      "id": "lb-news-254755737",
-      "time": "16:06",
-      "level": "B",
-      "source": "智通财经",
-      "title": "百洋股份发布上半年业绩，扭亏为盈至 1178.93 万元",
-      "summary": "智通财经 APP 讯，百洋股份发布 2025 年半年度报告，报告期内，公司实现营业收入 16.94 亿元，同比增长 38.34%。实现归属于上市公司股东的净利润 1178.93 万元。实现归属于上市公司股东的扣除非经常性损益的净利润 661.45 万元。基本每股收益 0.03 元。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "包装食品和肉类"
-      ],
-      "relatedStocks": [
-        "002696"
-      ],
-      "url": "https://longbridge.com/news/254755737"
-    },
-    {
-      "id": "lb-news-287613933",
-      "time": "17:49",
-      "level": "B",
-      "source": "同壁财经",
-      "title": "龙虎榜 | 合百集团（000417）跌停，买入前 5 共买入 1.31 亿元，卖出前 5 共卖出 1.3 亿元，上榜原因：日跌幅偏离值达到 7% 的前 5 只证券",
-      "summary": "合百集团（000417）于 5 月 26 日跌停，收盘价 9.32 元，流通市值 72.61 亿元。龙虎榜买入额 1.32 亿元，卖出额 1.4 亿元，净买额-746.84 万元。买入前 5 名合计 1.31 亿元，卖出前 5 名合计 1.3 亿元。2025 年营业收入 66.96 亿元，净利润 1.60 亿元，均出现下降。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "零售商"
-      ],
-      "relatedStocks": [
-        "000417"
-      ],
-      "url": "https://longbridge.com/news/287613933"
-    },
-    {
-      "id": "lb-news-286890723",
-      "time": "18:01",
-      "level": "B",
-      "source": "同壁财经",
-      "title": "龙虎榜 | 合百集团（000417）涨停，上榜原因：连续三个交易日内，涨幅偏离值累计达到 20%",
-      "summary": "合百集团（000417）于 5 月 19 日涨停，原因是连续三个交易日内涨幅偏离值累计达到 20%。龙虎榜买入额为 1.03 亿元，卖出额为 4802.21 万元，净买额为 5487.6 万元。买入金额最大的前五名合计买入 8823.08 万元，卖出金额最大的前五名合计卖出 4800.23 万元。收盘价为 8.66 元，流通市值为 67.46 亿元。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "零售商"
-      ],
-      "relatedStocks": [
-        "000417"
-      ],
-      "url": "https://longbridge.com/news/286890723"
-    },
-    {
-      "id": "lb-news-286889947",
-      "time": "17:56",
-      "level": "B",
-      "source": "同壁财经",
-      "title": "沪指涨 0.92%，沪深两市 85 只个股登上龙虎榜，中国卫星、合百集团等在列",
-      "summary": "2026 年 5 月 19 日，沪指涨 0.92%，深证成指涨 0.26%，创业板指跌 0.16%。85 只个股登上龙虎榜，其中中国卫星跌 10.00%，收盘价 87.23 元；衢州发展跌 10.00%，收盘价 3.96 元；万通发展涨 10.04%，收盘价 13.92 元。龙虎榜买入额 4.65 亿元，卖出额 7.89 亿元，净买额-3.25 亿元。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "零售商"
-      ],
-      "relatedStocks": [
-        "000417"
-      ],
-      "url": "https://longbridge.com/news/286889947"
-    },
-    {
-      "id": "lb-news-263579107",
-      "time": "00:42",
-      "level": "B",
-      "source": "智通财经",
-      "title": "大连友谊发布前三季度业绩，归母净亏损 5710.01 万元",
-      "summary": "智通财经 APP 讯，大连友谊发布 2025 年三季度报告，该公司前三季度营业收入为 2.59 亿元，同比增长 107.52%。归属于上市公司股东的净亏损为 5710.01 万元。归属于上市公司股东的扣除非经常性损益的净亏损为 4806.35 万元。基本每股亏损为 0.16 元。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "零售商"
-      ],
-      "relatedStocks": [
-        "000679"
-      ],
-      "url": "https://longbridge.com/news/263579107"
-    },
-    {
-      "id": "lb-news-263010859",
-      "time": "14:18",
-      "level": "B",
-      "source": "智通财经",
+      "source": "华尔街见闻",
       "title": "",
-      "summary": "A 股零售板块短线拉升，国光连锁涨停创新高，东百集团、大连友谊、上海九百、万辰集团、广百股份跟涨。",
+      "summary": "A 股水产养殖板块开盘领涨，中水渔业 4 连板，开创国际、东方海洋、獐子岛、大湖股份等纷纷高开。",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "零售商"
+        "高换手主板"
       ],
       "relatedStocks": [
-        "000679"
+        "002086"
       ],
-      "url": "https://longbridge.com/news/263010859"
+      "url": "https://wallstreetcn.com/livenews/3006845"
     },
     {
-      "id": "lb-news-256471508",
-      "time": "09:41",
+      "id": "lb-news-302259751",
+      "time": "16:27",
       "level": "B",
-      "source": "智通财经",
-      "title": "零售板块拉升，汇嘉时代涨停",
-      "summary": "零售板块有所拉升，汇嘉时代涨停，友好集团、居然智家、大连友谊、深赛格、三江购物跟涨。",
+      "source": "Yicai",
+      "title": "润建股份子公司签署2亿美元AI Token服务大单，股价涨停",
+      "summary": "润建股份股价触及日线交易上限，收于 46.40 元人民币，上涨 10%，此前其子公司与一家海外客户签署了价值 2 亿美元的 AI Token 服务合同。这份为期一年的合同保证了最低收入，并支持润建股份在计算网络服务领域的扩张，该业务占上半年收入的 13.8%",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "零售商"
+        "高换手主板"
       ],
       "relatedStocks": [
-        "000679"
+        "002929"
       ],
-      "url": "https://longbridge.com/news/256471508"
+      "url": "https://www.yicaiglobal.com/news/chinas-runjian-jumps-by-limit-after-unit-signs-ai-token-services-deal-with-overseas-client-worth-usd200"
+    },
+    {
+      "id": "lb-news-289159824",
+      "time": "16:40",
+      "level": "B",
+      "source": "同壁财经",
+      "title": "润建股份（002929）：中标石家庄市电子政务中心采购项目，中标金额为 326.25 万元",
+      "summary": "润建股份公告中标石家庄市电子政务中心采购项目，中标金额为 326.25 万元。该公司 2025 年营收 103.49 亿元，净利 0.38 亿元；2026 年一季度营收 18.20 亿元，净利 0.13 亿元。公司主营通信网络、能源网络及数字网络等业务。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "002929"
+      ],
+      "url": "https://tongbicapital.com/article/detail?id=1173979"
+    },
+    {
+      "id": "lb-news-289145765",
+      "time": "14:30",
+      "level": "B",
+      "source": "同壁财经",
+      "title": "润建股份（002929）：中标三峡资产管理有限公司北京新能源分公司采购项目，中标金额为 3570.00 万元",
+      "summary": "润建股份（002929）公告中标三峡资产管理有限公司北京新能源分公司采购项目，中标金额为 3570.00 万元。该公司 2025 年营收 103.49 亿元，净利润 0.38 亿元；2026 年一季度营收 18.20 亿元，净利润 0.13 亿元。公司主营通信、能源、数字及算力网络业务。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "高换手主板"
+      ],
+      "relatedStocks": [
+        "002929"
+      ],
+      "url": "https://tongbicapital.com/article/detail?id=1173767"
     },
     {
       "id": "lb-anomaly-0",
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "华海药业：大笔卖出",
+      "title": "航天信息：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "600521"
+        "600271"
       ],
       "url": ""
     },
@@ -199,14 +201,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "浦发银行：大笔买入",
+      "title": "洛阳钼业：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "600000"
+        "603993"
       ],
       "url": ""
     },
@@ -215,14 +219,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "中国银行：大笔买入",
+      "title": "世纪恒通：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "601988"
+        "301428"
       ],
       "url": ""
     },
@@ -231,14 +237,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "上纬新材：大笔买入",
+      "title": "安培龙：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "688585"
+        "301413"
       ],
       "url": ""
     },
@@ -247,14 +255,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "马矿股份：大笔卖出",
+      "title": "裕兴股份：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "601123"
+        "300305"
       ],
       "url": ""
     },
@@ -263,14 +273,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "复星医药：大笔买入",
+      "title": "万兴科技：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "600196"
+        "300624"
       ],
       "url": ""
     },
@@ -279,14 +291,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "中贝通信：大笔卖出",
+      "title": "杭州园林：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "603220"
+        "300649"
       ],
       "url": ""
     },
@@ -295,14 +309,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "欧圣电气：大笔卖出",
+      "title": "亿纬锂能：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "301187"
+        "300014"
       ],
       "url": ""
     },
@@ -311,14 +327,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "容大感光：大笔卖出",
+      "title": "东方电热：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300576"
+        "300217"
       ],
       "url": ""
     },
@@ -327,14 +345,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "铜牛信息：大笔卖出",
+      "title": "爱尔眼科：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300895"
+        "300015"
       ],
       "url": ""
     },
@@ -343,14 +363,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "捷佳伟创：大笔买入",
+      "title": "*ST春兴：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300724"
+        "002547"
       ],
       "url": ""
     },
@@ -359,14 +381,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "同花顺：大笔卖出",
+      "title": "海洋王：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300033"
+        "002724"
       ],
       "url": ""
     },
@@ -375,14 +399,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "扬杰科技：大笔买入",
+      "title": "恺英网络：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300373"
+        "002517"
       ],
       "url": ""
     },
@@ -391,14 +417,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "机器人：大笔卖出",
+      "title": "方大炭素：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "300024"
+        "600516"
       ],
       "url": ""
     },
@@ -407,14 +435,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "川恒股份：大笔买入",
+      "title": "ST金顶：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002895"
+        "600678"
       ],
       "url": ""
     },
@@ -423,14 +453,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "ST天际：大笔买入",
+      "title": "盈方微：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002759"
+        "000670"
       ],
       "url": ""
     },
@@ -439,14 +471,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "四维图新：大笔买入",
+      "title": "东方海洋：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002405"
+        "002086"
       ],
       "url": ""
     },
@@ -455,14 +489,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "奥普光电：大笔买入",
+      "title": "贤丰控股：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002338"
+        "002141"
       ],
       "url": ""
     },
@@ -471,14 +507,16 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "歌尔股份：大笔买入",
+      "title": "金螳螂：大笔买入",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002241"
+        "002081"
       ],
       "url": ""
     },
@@ -487,23 +525,25 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "奥特佳：大笔卖出",
+      "title": "创维数字：大笔卖出",
       "tags": [
         "盘面",
         "异动"
       ],
-      "relatedThemes": [],
+      "relatedThemes": [
+        "市场异动"
+      ],
       "relatedStocks": [
-        "002239"
+        "000810"
       ],
       "url": ""
     }
   ],
   "refresh": {
     "tab": "evidence",
-    "snapshotId": "2026-11-05T154908+0800",
-    "updatedAt": "2026-11-05T15:49:08+08:00",
-    "sourceTimestamp": "2026-05-26T09:49:16Z",
+    "snapshotId": "2026-11-09T154234+0800",
+    "updatedAt": "2026-11-09T15:42:34+08:00",
+    "sourceTimestamp": "2026-10-19T08:27:14Z",
     "mode": "real",
     "status": "refreshed"
   }

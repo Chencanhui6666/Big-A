@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-09T154234+0800",
+    "asOf": "2026-11-09T15:42:34+08:00",
+    "tradeDate": "2026-11-09",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-09T15:41:54+08:00"
+  },
+  "marketState": {
+    "label": "Neutral & gradually rising",
+    "riskAppetite": 54
+  },
+  "summary": {
+    "highConfidenceThemes": 1,
+    "events30m": 100,
+    "confirmationRate": 0.07,
+    "credibleEvents": 9
+  },
+  "themes": [
+    {
+      "rank": 1,
+      "name": "高换手主板",
+      "score": 95,
+      "change": 5.8,
+      "stage": "加速",
+      "catalyst": "60只样本出现量价或异动信号",
+      "breadth": "60/60",
+      "turnover": 663.8
+    }
+  ],
+  "leadingTheme": {
+    "name": "高换手主板",
+    "score": 95,
+    "novelty": 70,
+    "velocity": 96.4,
+    "confirmation": 167
+  },
+  "sourceHealth": {
+    "healthy": 3,
+    "total": 3,
+    "delayedSources": [],
+    "quoteTimestamp": "2026-11-09T15:00:00+08:00"
+  },
+  "refresh": {
+    "tab": "radar",
+    "snapshotId": "2026-11-09T154234+0800",
+    "updatedAt": "2026-11-09T15:42:34+08:00",
+    "sourceTimestamp": "2026-11-09T15:00:00+08:00",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}
