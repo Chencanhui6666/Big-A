@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-11T154556+0800",
+    "asOf": "2026-11-11T15:45:56+08:00",
+    "tradeDate": "2026-11-11",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-11T15:44:02+08:00"
+  },
+  "summary": {
+    "total": 115,
+    "official": 0,
+    "confirmed": 15,
+    "duplicateRate": 0
+  },
+  "events": [
+    {
+      "id": "lb-news-302840460",
+      "time": "15:48",
+      "level": "B",
+      "source": "Yicai",
+      "title": "业绩分化加剧，中国AI短剧概念股上涨",
+      "summary": "受投资者兴趣推动，中国 AI 短剧概念股大幅上涨，但各公司财务表现显著分化。慈文传媒和欢瑞世纪等公司股价涨停，而德才股份则报告处于早期亏损阶段。专家指出，定价权掌握在流量控制方和 IP 持有者手中，而传统制作团队因供应急剧扩张和价格战面临高风险及利润波动",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电影和娱乐"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://www.yicaiglobal.com/news/chinese-ai-short-drama-stocks-rise-amid-intensifying-performance-divergence"
+    },
+    {
+      "id": "lb-news-278632914",
+      "time": "08:42",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "AI 短剧火热，业内人士称 “是接下来最大风口”，行业内 90% 公司仍处于亏损状态",
+      "summary": "AI 短剧行业正在经历快速增长，业内人士认为这是未来最大的风口。北京剧头科技文化有限公司总经理唐朝在行业大会上指出，AI 仿真人短剧的市场份额已从去年的 7% 上升至 38%。预计到 2026 年，AI 漫剧的用户规模将从 2025 年的 1.2 亿增至 2.8 亿，市场规模将达到 240 亿元。尽管如此，行业内 90% 的公司仍处于亏损状态。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电影和娱乐"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3067642"
+    },
+    {
+      "id": "lb-news-262043474",
+      "time": "19:36",
+      "level": "B",
+      "source": "智通财经",
+      "title": "慈文传媒发布前三季度业绩，归母净亏损 2740.64 万元",
+      "summary": "智通财经 APP 讯，慈文传媒发布 2025 年三季度报告，该公司前三季度营业收入为 1.93 亿元，同比增长 266.36%。归属于上市公司股东的净亏损为 2740.64 万元。归属于上市公司股东的扣除非经常性损益的净亏损为 3865.22 万元。基本每股亏损为 0.0577 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电影和娱乐"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1357741.html"
+    },
+    {
+      "id": "lb-news-266122930",
+      "time": "13:41",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股冰雪经济概念午后走强，雪人集团直线涨停，晶雪节能涨超 7%，长白山、天府文旅、大连圣亚、冰山冷热等涨幅居前。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3005614"
+    },
+    {
+      "id": "lb-news-262198557",
+      "time": "17:13",
+      "level": "B",
+      "source": "智通财经",
+      "title": "冰山冷热发布前三季度业绩，归母净利润 9029.31 万元，同比下降 4.53%",
+      "summary": "智通财经 APP 讯，冰山冷热发布 2025 年三季度报告，前三季度，公司实现营业收入 36.13 亿元，同比下降 2.73%。归属于上市公司股东的净利润 9029.31 万元，同比下降 4.53%。归属于上市公司股东的扣除非经常性损益的净利润 7918.95 万元，同比增长 11.45%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1358121.html"
+    },
+    {
+      "id": "lb-news-262194270",
+      "time": "16:52",
+      "level": "B",
+      "source": "智通财经",
+      "title": "冰山冷热：第三季度净利润 1075.21 万元，同比下降 32.99%",
+      "summary": "冰山冷热公告，第三季度营收为 12.12 亿元，同比下降 3.16%；净利润为 1075.21 万元，同比下降 32.99%。前三季度营收为 36.13 亿元，同比下降 2.73%；净利润为 9029.31 万元，同比下降 4.53%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6628268"
+    },
+    {
+      "id": "lb-news-248414366",
+      "time": "19:31",
+      "level": "B",
+      "source": "智通财经",
+      "title": "*ST 大晟：预计上半年亏损 1500 万元至 3000 万元",
+      "summary": "*ST 大晟预计 2025 年上半年亏损 1500 万元至 3000 万元。公司加大海外短剧业务推广，付费用户数量增长，相关推广费用增加。同时，积极布局自制精品短剧、国内短剧发行等业务，导致管理费用上升。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子游戏与多媒体"
+      ],
+      "relatedStocks": [
+        "600892"
+      ],
+      "url": "http://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6307836"
+    },
+    {
+      "id": "lb-news-241036108",
+      "time": "20:10",
+      "level": "B",
+      "source": "智通财经",
+      "title": "*ST 大晟：全资子公司拟出资 100 万元设立熠梦文化",
+      "summary": "*ST 大晟公告，公司全资子公司悦融投资拟出资 100 万元，占注册资本的 100%，设立广州熠梦文化传媒有限公司。本次投资不构成关联交易或重大资产重组。过去 12 个月内，公司对外股权投资累计金额已达 1216.9 万元，占最近一期经审计净资产的 15.93%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子游戏与多媒体"
+      ],
+      "relatedStocks": [
+        "600892"
+      ],
+      "url": "http://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6136299"
+    },
+    {
+      "id": "lb-news-238098932",
+      "time": "22:51",
+      "level": "B",
+      "source": "智通财经",
+      "title": "大晟文化：2025 年第一季度净亏损 1014.18 万元",
+      "summary": "大晟文化公告，2025 年第一季度营业收入 5589.01 万元，同比增长 37.69%。净亏损 1014.18 万元，去年同期净亏损 864.7 万元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子游戏与多媒体"
+      ],
+      "relatedStocks": [
+        "600892"
+      ],
+      "url": "http://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6068610"
+    },
+    {
+      "id": "lb-news-274908692",
+      "time": "11:36",
+      "level": "B",
+      "source": "36Kr",
+      "title": "A 股三大指数午间休盘集体下跌，贵金属板块走弱",
+      "summary": "36 氪获悉，A 股三大指数午间休盘集体下跌，沪指跌 1.03%，深成指跌 1.81%，创业板跌 1.94%；光伏、光模块领跌，钧达股份、双良节能跌停，捷佳伟创、德科立跌超 10%，源杰科技跌近 7%；贵金属板块走弱，湖南黄金、湖南白银触及跌停；短剧游戏概念走强，天地在线涨停，幸福蓝海、浙文影业涨超 10%；沪深京三市近 3700 股下跌。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "纺织品"
+      ],
+      "relatedStocks": [
+        "601599"
+      ],
+      "url": "https://36kr.com/newsflashes/3669858502533765"
+    },
+    {
+      "id": "lb-news-262405227",
+      "time": "18:36",
+      "level": "B",
+      "source": "智通财经",
+      "title": "浙文影业：公司暂无手游方面业务",
+      "summary": "浙文影业 10 月 23 日在互动平台回复称，公司开展的业务中暂无手游方面的业务。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "纺织品"
+      ],
+      "relatedStocks": [
+        "601599"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6633552"
+    },
+    {
+      "id": "lb-news-255150648",
+      "time": "16:29",
+      "level": "B",
+      "source": "智通财经",
+      "title": "浙文影业：钱文龙拟减持 0.4308% 股份",
+      "summary": "浙文影业公告，钱文龙先生持有 5802.45 万股，占 4.9998%，与一致行动人黄春洪合计持有 6100.25 万股，占 5.2564%。钱文龙计划 2025 年 9 月 22 日至 2025 年 12 月 20 日，通过集中竞价减持不超过 500 万股，减持比例不超过 0.4308%。减持价格按减持实施时的市场价格确定。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "纺织品"
+      ],
+      "relatedStocks": [
+        "601599"
+      ],
+      "url": "http://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6459140"
+    },
+    {
+      "id": "lb-news-270444682",
+      "time": "13:17",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股机器人概念股异动拉升，首开股份直线涨停，景兴纸业、襄阳轴承、长盛轴承等冲高。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "汽车零部件及设备"
+      ],
+      "relatedStocks": [
+        "000678"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3024712"
+    },
+    {
+      "id": "lb-news-267765265",
+      "time": "11:36",
+      "level": "B",
+      "source": "阿斯达克财经网",
+      "title": "《沪深》A 股三大指数半日升 0.2% 至 0.7% 机械人概念及半导体股上扬",
+      "summary": "A 股三大指数半日升 0.2% 至 0.7%，机械人概念及半导体股上扬。人民银行开展 3,013 亿元七天期逆回购操作，净回笼 737 亿元。沪指升 0.2%，深证成指升 0.7%，创业板指升 0.7%。内银股偏软，工商银行跌 0.5%，建设银行跌 0.7%。宁德时代近平收，比亚迪升 0.5%。万科 A 跌幅收窄至 0.9%。龙头芯片股中芯升 0.6%，华虹升 2%。半导体股亚光科技涨 11%，晶合集成扬 8.6%。机械人概念股襄阳轴承涨停，力星股份涨 14.8%，步科股份涨 11.9%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "汽车零部件及设备"
+      ],
+      "relatedStocks": [
+        "000678"
+      ],
+      "url": "https://www.aastocks.com/tc/stocks/analysis/china-hot-topic-content.aspx?id=200000555369"
+    },
+    {
+      "id": "lb-news-263564016",
+      "time": "23:20",
+      "level": "B",
+      "source": "智通财经",
+      "title": "襄阳轴承发布前三季度业绩，归母净亏损 2685.77 万元",
+      "summary": "智通财经 APP 讯，襄阳轴承发布 2025 年三季度报告，该公司前三季度营业收入为 11.79 亿元，同比增长 7.65%。归属于上市公司股东的净亏损为 2685.77 万元。归属于上市公司股东的扣除非经常性损益的净亏损为 3364.04 万元。基本每股亏损为 0.06 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "汽车零部件及设备"
+      ],
+      "relatedStocks": [
+        "000678"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1363234.html"
+    },
+    {
+      "id": "lb-anomaly-0",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "天奈科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688116"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-1",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "永泰能源：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600157"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-2",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "福建水泥：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600802"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-3",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "信科移动-U：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688387"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-4",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "宝钢股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600019"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-5",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "中国能建：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601868"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-6",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "中邮科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688648"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-7",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "乖宝宠物：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301498"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-8",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "能辉科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301046"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-9",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "怡合达：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301029"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-10",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "米奥会展：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300795"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-11",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "蒙草生态：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300355"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-12",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "迪安诊断：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300244"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-13",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "博济医药：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300404"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-14",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "信维通信：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300136"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-15",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "群兴玩具：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002575"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-16",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "吉大正元：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "003029"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-17",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "光启技术：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002625"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-18",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "雷赛智能：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002979"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-19",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "万润科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002654"
+      ],
+      "url": ""
+    }
+  ],
+  "refresh": {
+    "tab": "evidence",
+    "snapshotId": "2026-11-11T154556+0800",
+    "updatedAt": "2026-11-11T15:45:56+08:00",
+    "sourceTimestamp": "2026-10-23T07:48:16Z",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}
