@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-12T154858+0800",
+    "asOf": "2026-11-12T15:48:58+08:00",
+    "tradeDate": "2026-11-12",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-12T15:45:09+08:00"
+  },
+  "marketState": {
+    "label": "Neutral & gradually dropping",
+    "riskAppetite": 39
+  },
+  "summary": {
+    "highConfidenceThemes": 1,
+    "events30m": 100,
+    "confirmationRate": 0,
+    "credibleEvents": 15
+  },
+  "themes": [
+    {
+      "rank": 1,
+      "name": "全市场量价筛选",
+      "score": 95,
+      "change": 4.9,
+      "stage": "加速",
+      "catalyst": "60只样本出现量价或异动信号",
+      "breadth": "60/60",
+      "turnover": 932.4
+    }
+  ],
+  "leadingTheme": {
+    "name": "全市场量价筛选",
+    "score": 95,
+    "novelty": 70,
+    "velocity": 89.2,
+    "confirmation": 167
+  },
+  "sourceHealth": {
+    "healthy": 3,
+    "total": 3,
+    "delayedSources": [],
+    "quoteTimestamp": "2026-11-12T15:00:00+08:00"
+  },
+  "refresh": {
+    "tab": "radar",
+    "snapshotId": "2026-11-12T154858+0800",
+    "updatedAt": "2026-11-12T15:48:58+08:00",
+    "sourceTimestamp": "2026-11-12T15:00:00+08:00",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}

@@ -1,20 +1,20 @@
 {
   "meta": {
-    "snapshotId": "2026-11-11T154556+0800",
-    "asOf": "2026-11-11T15:45:56+08:00",
-    "tradeDate": "2026-11-11",
+    "snapshotId": "2026-11-12T154858+0800",
+    "asOf": "2026-11-12T15:48:58+08:00",
+    "tradeDate": "2026-11-12",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-11T15:44:02+08:00"
+    "capturedAt": "2026-11-12T15:45:09+08:00"
   },
   "marketState": {
-    "label": "Warm & gradually dropping",
-    "riskAppetite": 70
+    "label": "Neutral & gradually dropping",
+    "riskAppetite": 39
   },
   "summary": {
-    "highConfidenceThemes": 6,
+    "highConfidenceThemes": 1,
     "events30m": 100,
     "confirmationRate": 0,
     "credibleEvents": 15
@@ -22,83 +22,33 @@
   "themes": [
     {
       "rank": 1,
-      "name": "工业机械",
+      "name": "全市场量价筛选",
       "score": 95,
-      "change": 5.7,
+      "change": 4.9,
       "stage": "加速",
-      "catalyst": "9只样本出现量价或异动信号",
-      "breadth": "9/60",
-      "turnover": 118.8
-    },
-    {
-      "rank": 2,
-      "name": "电子元件",
-      "score": 84,
-      "change": 4,
-      "stage": "加速",
-      "catalyst": "3只样本出现量价或异动信号",
-      "breadth": "3/60",
-      "turnover": 73.4
-    },
-    {
-      "rank": 3,
-      "name": "多元化金属与采矿",
-      "score": 85,
-      "change": 7,
-      "stage": "加速",
-      "catalyst": "1只样本出现量价或异动信号",
-      "breadth": "1/60",
-      "turnover": 63.7
-    },
-    {
-      "rank": 4,
-      "name": "工程承包商",
-      "score": 85,
-      "change": 4.3,
-      "stage": "加速",
-      "catalyst": "3只样本出现量价或异动信号",
-      "breadth": "3/60",
-      "turnover": 63.6
-    },
-    {
-      "rank": 5,
-      "name": "汽车零部件及设备",
-      "score": 94,
-      "change": 6.1,
-      "stage": "加速",
-      "catalyst": "4只样本出现量价或异动信号",
-      "breadth": "4/60",
-      "turnover": 62.2
-    },
-    {
-      "rank": 6,
-      "name": "电影和娱乐",
-      "score": 92,
-      "change": 5.3,
-      "stage": "加速",
-      "catalyst": "4只样本出现量价或异动信号",
-      "breadth": "4/60",
-      "turnover": 55.3
+      "catalyst": "60只样本出现量价或异动信号",
+      "breadth": "60/60",
+      "turnover": 932.4
     }
   ],
   "leadingTheme": {
-    "name": "工业机械",
+    "name": "全市场量价筛选",
     "score": 95,
     "novelty": 70,
-    "velocity": 95.6,
+    "velocity": 89.2,
     "confirmation": 167
   },
   "sourceHealth": {
     "healthy": 3,
     "total": 3,
     "delayedSources": [],
-    "quoteTimestamp": "2026-11-11T15:00:00+08:00"
+    "quoteTimestamp": "2026-11-12T15:00:00+08:00"
   },
   "refresh": {
     "tab": "radar",
-    "snapshotId": "2026-11-11T154556+0800",
-    "updatedAt": "2026-11-11T15:45:56+08:00",
-    "sourceTimestamp": "2026-11-11T15:00:00+08:00",
+    "snapshotId": "2026-11-12T154858+0800",
+    "updatedAt": "2026-11-12T15:48:58+08:00",
+    "sourceTimestamp": "2026-11-12T15:00:00+08:00",
     "mode": "real",
     "status": "refreshed"
   }

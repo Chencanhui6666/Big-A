@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshotId": "2026-11-11T154556+0800",
-    "asOf": "2026-11-11T15:45:56+08:00",
-    "tradeDate": "2026-11-11",
+    "snapshotId": "2026-11-12T154858+0800",
+    "asOf": "2026-11-12T15:48:58+08:00",
+    "tradeDate": "2026-11-12",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-11T15:44:02+08:00"
+    "capturedAt": "2026-11-12T15:45:09+08:00"
   },
   "rules": {
     "initialCapital": 1000000,
@@ -36,6 +36,11 @@
       "positions": [],
       "tradeHistory": [],
       "nav": [
+        {
+          "date": "2026-08-31",
+          "totalAsset": 1000000,
+          "benchmark": 0.998
+        },
         {
           "date": "2026-10-08",
           "totalAsset": 1000000,
@@ -70,11 +75,16 @@
           "date": "2026-11-11",
           "totalAsset": 1000000,
           "benchmark": 0.998
+        },
+        {
+          "date": "2026-11-12",
+          "totalAsset": 1000000,
+          "benchmark": 0.999
         }
       ],
       "nextPlan": {
-        "generatedAt": "2026-11-11T15:45:56+08:00",
-        "executeOn": "2026-11-12",
+        "generatedAt": "2026-11-12T15:48:58+08:00",
+        "executeOn": "2026-11-13",
         "status": "READY",
         "orders": []
       },
@@ -90,7 +100,47 @@
         "maxTotalPosition": 0.4,
         "reason": "组合风险门槛通过"
       },
-      "recoveredOrders": [],
+      "recoveredOrders": [
+        {
+          "id": "O-2026-08-31-600227",
+          "createdAt": "2026-11-12T15:48:58+08:00",
+          "planDate": "2026-08-31",
+          "recoveredAt": "2026-11-12T15:48:58+08:00",
+          "code": "600227",
+          "name": "赤天化",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.1,
+          "reason": "全市场初筛第7名；当日涨跌幅 10.10%，成交额 16.01亿元。 来自5012只有效A股的全市场初筛，全市场排名 #7；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-08-31 的Longbridge历史开盘价，不能事后替代"
+        },
+        {
+          "id": "O-2026-08-31-002742",
+          "createdAt": "2026-11-12T15:48:58+08:00",
+          "planDate": "2026-08-31",
+          "recoveredAt": "2026-11-12T15:48:58+08:00",
+          "code": "002742",
+          "name": "冀衡医药",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.08,
+          "reason": "全市场初筛第5名；当日涨跌幅 10.05%，成交额 13.45亿元。 来自5012只有效A股的全市场初筛，全市场排名 #5；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-08-31 的Longbridge历史开盘价，不能事后替代"
+        },
+        {
+          "id": "O-2026-08-31-600354",
+          "createdAt": "2026-11-12T15:48:58+08:00",
+          "planDate": "2026-08-31",
+          "recoveredAt": "2026-11-12T15:48:58+08:00",
+          "code": "600354",
+          "name": "敦煌种业",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.06,
+          "reason": "全市场初筛第13名；当日涨跌幅 10.05%，成交额 8.70亿元。 来自5012只有效A股的全市场初筛，全市场排名 #13；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-08-31 的Longbridge历史开盘价，不能事后替代"
+        }
+      ],
       "recoveredTrades": [],
       "todayOrders": [],
       "todayTrades": [],
@@ -143,13 +193,13 @@
   "comparison": {
     "modelReturn": 0,
     "assistedReturn": 0,
-    "benchmarkReturn": -0.20000000000000018
+    "benchmarkReturn": -0.10000000000000009
   },
   "refresh": {
     "tab": "portfolio",
-    "snapshotId": "2026-11-11T154556+0800",
-    "updatedAt": "2026-11-11T15:45:56+08:00",
-    "sourceTimestamp": "2026-11-11T15:45:56+08:00",
+    "snapshotId": "2026-11-12T154858+0800",
+    "updatedAt": "2026-11-12T15:48:58+08:00",
+    "sourceTimestamp": "2026-11-12T15:48:58+08:00",
     "mode": "real",
     "status": "refreshed"
   }

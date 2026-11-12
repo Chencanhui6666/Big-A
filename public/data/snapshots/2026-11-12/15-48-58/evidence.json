@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-12T154858+0800",
+    "asOf": "2026-11-12T15:48:58+08:00",
+    "tradeDate": "2026-11-12",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-12T15:45:09+08:00"
+  },
+  "summary": {
+    "total": 115,
+    "official": 0,
+    "confirmed": 15,
+    "duplicateRate": 0
+  },
+  "events": [
+    {
+      "id": "lb-news-280940557",
+      "time": "10:08",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "福建本地股逆势拉升，平潭发展快速涨停，海峡创新涨超 10%，漳州发展、路桥信息、厦门港务、福建水泥等纷纷冲高。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600802"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3078901"
+    },
+    {
+      "id": "lb-news-267763944",
+      "time": "11:36",
+      "level": "B",
+      "source": "36Kr",
+      "title": "A 股三大指数午间休盘集体上涨，福建本地股走强",
+      "summary": "36 氪获悉，A 股三大指数午间休盘集体上涨，沪指涨 0.21%，深成指涨 0.72%，创业板指涨 0.71%；福建本地股走强，海通发展、福建水泥涨停，平潭发展涨超 4%；锂矿、半导体领涨，大中矿业涨停，盛新锂能涨超 6%，长光华芯涨超 4%；银行、制药板块跌幅居前，众生药业跌超 8%，邮储银行、中国银行跌超 1%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600802"
+      ],
+      "url": "https://36kr.com/newsflashes/3572183671487622"
+    },
+    {
+      "id": "lb-news-264130178",
+      "time": "11:30",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "11 月 4 日午间收评：创业板指半日跌 1.51%，福建本地股逆势爆发",
+      "summary": "11 月 4 日午间收盘，市场震荡调整，深成指和创业板指均跌超 1%。福建本地股表现强劲，漳州发展和福建水泥等多只股票涨停。电网设备板块也有拉升，中能电气和三变科技涨停。创新药概念股下跌，常山药业跌超 17%。整体来看，沪指跌 0.19%，深成指跌 1.27%，创业板跌 1.51%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600802"
+      ],
+      "url": "https://wallstreetcn.com/livenews/2998960"
+    },
+    {
+      "id": "lb-news-304763258",
+      "time": "21:00",
+      "level": "B",
+      "source": "Benzinga",
+      "title": "分析师质疑苹果估值、苹果利润率承压等：本周苹果圈动态",
+      "summary": "本周市场回顾聚焦苹果、亚马逊、高通和皇冠新材。亚马逊第三季度业绩不及预期。高通看到中国安卓市场复苏，但面临来自苹果的收入压力。皇冠新材在工业胶粘剂领域与 3M 竞争。尽管苹果业绩超预期，分析师仍因其估值过高而提出质疑。此外，苹果的利润率压力可能为美光等内存芯片制造商带来定价机会",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "001381"
+      ],
+      "url": "https://www.benzinga.com/markets/tech/26/11/63020016/top-market-stories-amazon-apple-qualcomm-micron-3m"
+    },
+    {
+      "id": "lb-news-304326656",
+      "time": "03:34",
+      "level": "B",
+      "source": "Benzinga",
+      "title": "苹果和特斯拉的供应商正挑战3M公司：投资者应了解的关键信息",
+      "summary": "C 皇冠新材料是一家为苹果和特斯拉提供工业胶粘剂的中国供应商，其首次公开募股（IPO）表现轰动，股价飙升 787%。该公司直接与全球巨头 3M 公司和日东电工展开竞争。尽管 C 皇冠 2025 年的营收增长至约 5.1 亿美元，但由于成本上升和贸易紧张局势，利润增长已放缓，2026 年利润甚至可能下滑。此次上市凸显了一种竞争性转变，即中国制造商正在寻求在全球电子和汽车供应链所依赖的专业材料领域发挥更大作用",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "001381"
+      ],
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/11/62883254/crown-new-materials-3m"
+    },
+    {
+      "id": "lb-news-304150920",
+      "time": "01:32",
+      "level": "B",
+      "source": "Benzinga",
+      "title": "北京暂停新IPO备案之际，中国胶带制造商C皇冠上市首日暴涨787%",
+      "summary": "中国胶带制造商 C 皇冠新材料在首次公开募股（IPO）首日飙升 787%，造就两位亿万富翁，与此同时，北京限制新的 IPO 备案以遏制投机并支持更广泛的市场。尽管新股上市获得巨大涨幅，但沪深 300 等成熟指数却大幅下跌。监管机构暂停新申请以限制供应并稳定现有股票，这可能会推迟人工智能开发商 DeepSeek 等公司的未来上市计划",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "001381"
+      ],
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/11/62832844/china-ipo-surge"
+    },
+    {
+      "id": "lb-news-266122930",
+      "time": "13:41",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股冰雪经济概念午后走强，雪人集团直线涨停，晶雪节能涨超 7%，长白山、天府文旅、大连圣亚、冰山冷热等涨幅居前。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3005614"
+    },
+    {
+      "id": "lb-news-262198557",
+      "time": "17:13",
+      "level": "B",
+      "source": "智通财经",
+      "title": "冰山冷热发布前三季度业绩，归母净利润 9029.31 万元，同比下降 4.53%",
+      "summary": "智通财经 APP 讯，冰山冷热发布 2025 年三季度报告，前三季度，公司实现营业收入 36.13 亿元，同比下降 2.73%。归属于上市公司股东的净利润 9029.31 万元，同比下降 4.53%。归属于上市公司股东的扣除非经常性损益的净利润 7918.95 万元，同比增长 11.45%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1358121.html"
+    },
+    {
+      "id": "lb-news-262194270",
+      "time": "16:52",
+      "level": "B",
+      "source": "智通财经",
+      "title": "冰山冷热：第三季度净利润 1075.21 万元，同比下降 32.99%",
+      "summary": "冰山冷热公告，第三季度营收为 12.12 亿元，同比下降 3.16%；净利润为 1075.21 万元，同比下降 32.99%。前三季度营收为 36.13 亿元，同比下降 2.73%；净利润为 9029.31 万元，同比下降 4.53%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6628268"
+    },
+    {
+      "id": "lb-news-302840460",
+      "time": "15:48",
+      "level": "B",
+      "source": "Yicai",
+      "title": "业绩分化加剧，中国AI短剧概念股上涨",
+      "summary": "受投资者兴趣推动，中国 AI 短剧概念股大幅上涨，但各公司财务表现显著分化。慈文传媒和欢瑞世纪等公司股价涨停，而德才股份则报告处于早期亏损阶段。专家指出，定价权掌握在流量控制方和 IP 持有者手中，而传统制作团队因供应急剧扩张和价格战面临高风险及利润波动",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://www.yicaiglobal.com/news/chinese-ai-short-drama-stocks-rise-amid-intensifying-performance-divergence"
+    },
+    {
+      "id": "lb-news-278632914",
+      "time": "08:42",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "AI 短剧火热，业内人士称 “是接下来最大风口”，行业内 90% 公司仍处于亏损状态",
+      "summary": "AI 短剧行业正在经历快速增长，业内人士认为这是未来最大的风口。北京剧头科技文化有限公司总经理唐朝在行业大会上指出，AI 仿真人短剧的市场份额已从去年的 7% 上升至 38%。预计到 2026 年，AI 漫剧的用户规模将从 2025 年的 1.2 亿增至 2.8 亿，市场规模将达到 240 亿元。尽管如此，行业内 90% 的公司仍处于亏损状态。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3067642"
+    },
+    {
+      "id": "lb-news-262043474",
+      "time": "19:36",
+      "level": "B",
+      "source": "智通财经",
+      "title": "慈文传媒发布前三季度业绩，归母净亏损 2740.64 万元",
+      "summary": "智通财经 APP 讯，慈文传媒发布 2025 年三季度报告，该公司前三季度营业收入为 1.93 亿元，同比增长 266.36%。归属于上市公司股东的净亏损为 2740.64 万元。归属于上市公司股东的扣除非经常性损益的净亏损为 3865.22 万元。基本每股亏损为 0.0577 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002343"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1357741.html"
+    },
+    {
+      "id": "lb-news-257452430",
+      "time": "09:35",
+      "level": "B",
+      "source": "智通财经",
+      "title": "百货零售板块短线拉升，供销大集涨停",
+      "summary": "百货零售板块短线拉升，供销大集涨停，中央商场、银座股份、茂业商业、文峰股份、大东方等纷纷走高。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600327"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6515246"
+    },
+    {
+      "id": "lb-news-254578245",
+      "time": "16:44",
+      "level": "B",
+      "source": "智通财经",
+      "title": "大东方发布半年度业绩，归母净利润 5904 万元，同比下降 45.33%",
+      "summary": "智通财经 APP 讯，大东方披露 2025 年半年度报告，报告期公司实现营收 18.05 亿元，同比下降 5.20%;归母净利润 5904 万元，同比下降 45.33%;扣非净利润 4214 万元，同比增长 52.06%;基本每股收益 0.067 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600327"
+      ],
+      "url": "http://www.zhitongcaijing.com/content/detail/1335258.html"
+    },
+    {
+      "id": "lb-news-251762189",
+      "time": "13:46",
+      "level": "B",
+      "source": "智通财经",
+      "title": "大东方等投资成立汽车销售服务公司",
+      "summary": "企查查 APP 显示，近日，宜兴吉泰汽车销售服务有限公司成立，法定代表人为苏建宇，经营范围包含：汽车销售；汽车零配件零售；电池零配件销售；新能源汽车整车销售等。企查查股权穿透显示，该公司由无锡商业大厦集团东方汽车有限公司等共同持股，后者由江苏无锡商业大厦集团有限公司、大东方共同持股。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600327"
+      ],
+      "url": "http://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6380354"
+    },
+    {
+      "id": "lb-anomaly-0",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "三棵树：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603737"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-1",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "大胜达：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603687"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-2",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "亚翔集成：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603929"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-3",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "中国中车：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601766"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-4",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "奥比中光-W：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688322"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-5",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "宁波建工：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601789"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-6",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "浙江东日：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600113"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-7",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "荣旗科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301360"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-8",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "指南针：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300803"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-9",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "贝特利：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301697"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-10",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "托伦斯：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301583"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-11",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "金刚光伏：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300093"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-12",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "华策影视：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300133"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-13",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "太极集团：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600129"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-14",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "极米科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688696"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-15",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "日丰股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002953"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-16",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "青岛银行：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002948"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-17",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "木林森：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002745"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-18",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "凯撒文化：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002425"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-19",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "跨境通：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002640"
+      ],
+      "url": ""
+    }
+  ],
+  "refresh": {
+    "tab": "evidence",
+    "snapshotId": "2026-11-12T154858+0800",
+    "updatedAt": "2026-11-12T15:48:58+08:00",
+    "sourceTimestamp": "2026-11-08T13:00:08Z",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}
