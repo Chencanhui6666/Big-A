@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-13T154355+0800",
+    "asOf": "2026-11-13T15:43:55+08:00",
+    "tradeDate": "2026-11-13",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-13T15:35:33+08:00"
+  },
+  "summary": {
+    "total": 109,
+    "official": 0,
+    "confirmed": 9,
+    "duplicateRate": 0
+  },
+  "events": [
+    {
+      "id": "lb-news-262143276",
+      "time": "09:33",
+      "level": "B",
+      "source": "智通财经",
+      "title": "湖北国资概念延续强势 武汉控股、湖北广电双双 2 连板",
+      "summary": "湖北国资概念延续强势，武汉控股、湖北广电双双 2 连板，理工光科、东湖高新涨超 6%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000665"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6626578"
+    },
+    {
+      "id": "lb-news-261861581",
+      "time": "18:50",
+      "level": "B",
+      "source": "智通财经",
+      "title": "湖北广电：前三季度净亏损 3.88 亿元",
+      "summary": "湖北广电 10 月 20 日发布 2025 年三季报，公司第三季度营业收入 3.14 亿元，同比下降 18.42%；净利润亏损 1.42 亿元。2025 年前三季度营业收入 11.36 亿元，同比下降 13.27%；净利润亏损 3.88 亿元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000665"
+      ],
+      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6620345"
+    },
+    {
+      "id": "lb-news-258038114",
+      "time": "16:05",
+      "level": "B",
+      "source": "智通财经",
+      "title": "湖北广电收到湖北证监局警示函",
+      "summary": "湖北广电于 2025 年 9 月 18 日收到湖北证监局的警示函，因其全资子公司在 2023 年度存在收入确认不当的情况，导致 2023 年度财务数据披露不准确。该公司此前已于 2025 年 4 月 29 日披露了相关的会计差错更正公告。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "000665"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1347256.html"
+    },
+    {
+      "id": "lb-news-266479295",
+      "time": "13:04",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股水产养殖板块再度拉升，獐子岛、大湖股份、好当家午后涨停，开创国际、东方海洋、中水渔业此前封板，百洋股份、天马科技等跟涨。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600467"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3006953"
+    },
+    {
+      "id": "lb-news-266102686",
+      "time": "09:28",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "水产养殖板块开盘大涨，大湖股份、中水渔业、开创国际、天马科技、东方海洋、好当家等多股竞价涨停。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600467"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3005471"
+    },
+    {
+      "id": "lb-news-263091293",
+      "time": "20:44",
+      "level": "B",
+      "source": "智通财经",
+      "title": "好当家发布前三季度业绩，归母净利润 2703 万元，同比下降 8.45%",
+      "summary": "智通财经 APP 讯，好当家披露 2025 年第三季度报告，公司前三季度实现营收 9.36 亿元，同比下降 3.73%;归母净利润 2703 万元，同比下降 8.45%;扣非净利润 1516 万元，同比增长 149.57%;基本每股收益 0.0185 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "600467"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1361555.html"
+    },
+    {
+      "id": "lb-news-303674649",
+      "time": "12:18",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "A股三大指数午盘跌0.3%-1.2%；医药股上涨；新易盛业绩公布后大跌近8%",
+      "summary": "截至午盘，A 股指数下跌 0.3%-1.2%，上证指数报 3,640 点，成交额超过 1 万亿元人民币。中国人民银行通过逆回购净投放 150 亿元人民币。医药股飙升，羚锐制药和毕得医药涨停。相反，尽管利润增长，但因库存担忧，新易盛暴跌近 8%，而胜宏科技因收益下降大幅下跌。大型银行和保险公司小幅下跌，而比亚迪和宁德时代微涨",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002172"
+      ],
+      "url": "https://www.aastocks.com/en/stocks/news/aafn-con/NOW.1552108/top-news/AAFN"
+    },
+    {
+      "id": "lb-news-263478784",
+      "time": "17:58",
+      "level": "B",
+      "source": "智通财经",
+      "title": "澳洋健康发布前三季度业绩，归母净利润 4011.37 万元，同比增长 3.71%",
+      "summary": "智通财经 APP 讯，澳洋健康发布 2025 年三季度报告，前三季度，公司实现营业收入 13.6 亿元，同比下降 9.39%。归属于上市公司股东的净利润 4011.37 万元，同比增长 3.71%。归属于上市公司股东的扣除非经常性损益的净利润 3202.85 万元，同比下降 10.61%。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002172"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1362852.html"
+    },
+    {
+      "id": "lb-news-256704015",
+      "time": "17:13",
+      "level": "B",
+      "source": "智通财经",
+      "title": "澳洋健康：筹划公司控制权变更事项 股票继续停牌",
+      "summary": "澳洋健康公告称，控股股东澳洋集团正在筹划股份转让，可能导致控股股东及实际控制人变更。公司股票自 2025 年 9 月 9 日起停牌，预计停牌不超过 3 个交易日。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "全市场量价筛选"
+      ],
+      "relatedStocks": [
+        "002172"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1343645.html"
+    },
+    {
+      "id": "lb-anomaly-0",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "德才股份：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "605287"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-1",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "清溢光电：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688138"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-2",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "新华百货：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600785"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-3",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "众智科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "301361"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-4",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "震裕科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300953"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-5",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "中际旭创：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300308"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-6",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "横河精密：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300539"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-7",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "迅游科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300467"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-8",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "通源石油：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300164"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-9",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "天华新能：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300390"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-10",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "华策影视：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300133"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-11",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "泰凌微：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688591"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-12",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "浙江世宝：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002703"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-13",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "圣阳股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002580"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-14",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "ST汇洲：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "002122"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-15",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "深圳机场：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "000089"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-16",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "漳州发展：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "000753"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-17",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "厦门信达：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "000701"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-18",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "藏格矿业：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "000408"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-19",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "大胜达：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603687"
+      ],
+      "url": ""
+    }
+  ],
+  "refresh": {
+    "tab": "evidence",
+    "snapshotId": "2026-11-13T154355+0800",
+    "updatedAt": "2026-11-13T15:43:55+08:00",
+    "sourceTimestamp": "2026-10-30T04:18:42Z",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}

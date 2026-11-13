@@ -1,54 +1,104 @@
 {
   "meta": {
-    "snapshotId": "2026-11-12T154858+0800",
-    "asOf": "2026-11-12T15:48:58+08:00",
-    "tradeDate": "2026-11-12",
+    "snapshotId": "2026-11-13T154355+0800",
+    "asOf": "2026-11-13T15:43:55+08:00",
+    "tradeDate": "2026-11-13",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-12T15:45:09+08:00"
+    "capturedAt": "2026-11-13T15:35:33+08:00"
   },
   "marketState": {
     "label": "Neutral & gradually dropping",
-    "riskAppetite": 39
+    "riskAppetite": 38
   },
   "summary": {
-    "highConfidenceThemes": 1,
+    "highConfidenceThemes": 3,
     "events30m": 100,
     "confirmationRate": 0,
-    "credibleEvents": 15
+    "credibleEvents": 9
   },
   "themes": [
     {
       "rank": 1,
-      "name": "全市场量价筛选",
+      "name": "房地产开发",
+      "score": 40,
+      "change": -9.4,
+      "stage": "分化",
+      "catalyst": "2只样本出现量价或异动信号",
+      "breadth": "2/60",
+      "turnover": 52.8
+    },
+    {
+      "rank": 2,
+      "name": "工业机械",
+      "score": 84,
+      "change": 0.1,
+      "stage": "发酵",
+      "catalyst": "6只样本出现量价或异动信号",
+      "breadth": "6/60",
+      "turnover": 49
+    },
+    {
+      "rank": 3,
+      "name": "电影和娱乐",
       "score": 95,
-      "change": 4.9,
+      "change": 10,
       "stage": "加速",
-      "catalyst": "60只样本出现量价或异动信号",
-      "breadth": "60/60",
-      "turnover": 932.4
+      "catalyst": "5只样本出现量价或异动信号",
+      "breadth": "5/60",
+      "turnover": 47.2
+    },
+    {
+      "rank": 4,
+      "name": "半导体厂商",
+      "score": 41,
+      "change": -9,
+      "stage": "分化",
+      "catalyst": "2只样本出现量价或异动信号",
+      "breadth": "2/60",
+      "turnover": 28.5
+    },
+    {
+      "rank": 5,
+      "name": "能源设备与服务",
+      "score": 35,
+      "change": -9.8,
+      "stage": "分化",
+      "catalyst": "1只样本出现量价或异动信号",
+      "breadth": "1/60",
+      "turnover": 28.1
+    },
+    {
+      "rank": 6,
+      "name": "制药",
+      "score": 70,
+      "change": 0.5,
+      "stage": "发酵",
+      "catalyst": "2只样本出现量价或异动信号",
+      "breadth": "2/60",
+      "turnover": 25.6
     }
   ],
   "leadingTheme": {
-    "name": "全市场量价筛选",
-    "score": 95,
+    "name": "房地产开发",
+    "score": 40,
     "novelty": 70,
-    "velocity": 89.2,
+    "velocity": 100,
     "confirmation": 167
   },
   "sourceHealth": {
     "healthy": 3,
     "total": 3,
     "delayedSources": [],
-    "quoteTimestamp": "2026-11-12T15:00:00+08:00"
+    "quoteTimestamp": "2026-11-13T15:00:00+08:00"
   },
   "refresh": {
     "tab": "radar",
-    "snapshotId": "2026-11-12T154858+0800",
-    "updatedAt": "2026-11-12T15:48:58+08:00",
-    "sourceTimestamp": "2026-11-12T15:00:00+08:00",
+    "snapshotId": "2026-11-13T154355+0800",
+    "updatedAt": "2026-11-13T15:43:55+08:00",
+    "sourceTimestamp": "2026-11-13T15:00:00+08:00",
     "mode": "real",
     "status": "refreshed"
   }

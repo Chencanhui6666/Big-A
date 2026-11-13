@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshotId": "2026-11-12T154858+0800",
-    "asOf": "2026-11-12T15:48:58+08:00",
-    "tradeDate": "2026-11-12",
+    "snapshotId": "2026-11-13T154355+0800",
+    "asOf": "2026-11-13T15:43:55+08:00",
+    "tradeDate": "2026-11-13",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-12T15:45:09+08:00"
+    "capturedAt": "2026-11-13T15:35:33+08:00"
   },
   "rules": {
     "initialCapital": 1000000,
@@ -40,6 +40,11 @@
           "date": "2026-08-31",
           "totalAsset": 1000000,
           "benchmark": 0.998
+        },
+        {
+          "date": "2026-09-01",
+          "totalAsset": 1000000,
+          "benchmark": 0.999
         },
         {
           "date": "2026-10-08",
@@ -80,11 +85,16 @@
           "date": "2026-11-12",
           "totalAsset": 1000000,
           "benchmark": 0.999
+        },
+        {
+          "date": "2026-11-13",
+          "totalAsset": 1000000,
+          "benchmark": 1
         }
       ],
       "nextPlan": {
-        "generatedAt": "2026-11-12T15:48:58+08:00",
-        "executeOn": "2026-11-13",
+        "generatedAt": "2026-11-13T15:43:55+08:00",
+        "executeOn": "2026-11-16",
         "status": "READY",
         "orders": []
       },
@@ -139,6 +149,45 @@
           "targetWeight": 0.06,
           "reason": "全市场初筛第13名；当日涨跌幅 10.05%，成交额 8.70亿元。 来自5012只有效A股的全市场初筛，全市场排名 #13；已通过普通A股账户权限过滤。",
           "rejectReason": "缺少 2026-08-31 的Longbridge历史开盘价，不能事后替代"
+        },
+        {
+          "id": "O-2026-09-01-002837",
+          "createdAt": "2026-11-13T15:43:55+08:00",
+          "planDate": "2026-09-01",
+          "recoveredAt": "2026-11-13T15:43:55+08:00",
+          "code": "002837",
+          "name": "英维克",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.1,
+          "reason": "市场异常：未知涨跌%，成交量 未知；当日涨跌幅 5.78%，成交额 60.91亿元。 来自3050只有效A股的全市场初筛，全市场排名 #17；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-09-01 的Longbridge历史开盘价，不能事后替代"
+        },
+        {
+          "id": "O-2026-09-01-601658",
+          "createdAt": "2026-11-13T15:43:55+08:00",
+          "planDate": "2026-09-01",
+          "recoveredAt": "2026-11-13T15:43:55+08:00",
+          "code": "601658",
+          "name": "邮储银行",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.08,
+          "reason": "市场异常：未知涨跌%，成交量 未知；当日涨跌幅 5.41%，成交额 28.24亿元。 来自3050只有效A股的全市场初筛，全市场排名 #76；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-09-01 的Longbridge历史开盘价，不能事后替代"
+        },
+        {
+          "id": "O-2026-09-01-001979",
+          "createdAt": "2026-11-13T15:43:55+08:00",
+          "planDate": "2026-09-01",
+          "recoveredAt": "2026-11-13T15:43:55+08:00",
+          "code": "001979",
+          "name": "招商蛇口",
+          "side": "BUY",
+          "status": "SKIPPED",
+          "targetWeight": 0.06,
+          "reason": "市场异常：未知涨跌%，成交量 未知；当日涨跌幅 -8.80%，成交额 26.28亿元。 来自3050只有效A股的全市场初筛，全市场排名 #91；已通过普通A股账户权限过滤。",
+          "rejectReason": "缺少 2026-09-01 的Longbridge历史开盘价，不能事后替代"
         }
       ],
       "recoveredTrades": [],
@@ -193,13 +242,13 @@
   "comparison": {
     "modelReturn": 0,
     "assistedReturn": 0,
-    "benchmarkReturn": -0.10000000000000009
+    "benchmarkReturn": 0
   },
   "refresh": {
     "tab": "portfolio",
-    "snapshotId": "2026-11-12T154858+0800",
-    "updatedAt": "2026-11-12T15:48:58+08:00",
-    "sourceTimestamp": "2026-11-12T15:48:58+08:00",
+    "snapshotId": "2026-11-13T154355+0800",
+    "updatedAt": "2026-11-13T15:43:55+08:00",
+    "sourceTimestamp": "2026-11-13T15:43:55+08:00",
     "mode": "real",
     "status": "refreshed"
   }
