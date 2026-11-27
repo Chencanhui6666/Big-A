@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-27T154621+0800",
+    "asOf": "2026-11-27T15:46:21+08:00",
+    "tradeDate": "2026-11-27",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-27T15:36:18+08:00"
+  },
+  "summary": {
+    "total": 109,
+    "official": 0,
+    "confirmed": 9,
+    "duplicateRate": 0
+  },
+  "events": [
+    {
+      "id": "lb-news-303881169",
+      "time": "09:38",
+      "level": "B",
+      "source": "MSN",
+      "title": "九阳股份共识目标价上调38.26%至10.57元人民币",
+      "summary": "九阳股份（深交所：002242）的共识一年期目标价已向上修正 38.26%，达到每股 10.57 元人民币，高于 2026 年 10 月 20 日此前的 7.64 元人民币预期。该综合数据代表了分析师目标的平均值，目前区间介于最低 3.84 元人民币至最高 19.42 元人民币之间。此次更新反映出分析师对公司估值的看法出现了显著的积极转变",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "家用电器"
+      ],
+      "relatedStocks": [
+        "002242"
+      ],
+      "url": "https://www.msn.com/en-us/money/economy/consensus-price-target-for-joyoung-co-increased-by-38-26-to-cn-10-57/ar-AA2gy9gq?ocid=finance-verthp-feeds"
+    },
+    {
+      "id": "lb-news-303769978",
+      "time": "22:39",
+      "level": "B",
+      "source": "PUBT",
+      "title": "自动系统（ASL）与华胜天成签署三年期供应协议",
+      "summary": "自动系统控股有限公司与其控股股东华胜天成签署了一份为期三年的供应协议，有效期自 2026 年 11 月 1 日至 2029 年 10 月 31 日。该协议涵盖相互的产品销售及服务，取代了此前的协议。年度上限设定为：2027 年至 2028 年每年 2,950 万港元，2026 年剩余时间为 490 万港元，2029 年 1 月至 10 月为 2,460 万港元",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "IT咨询"
+      ],
+      "relatedStocks": [
+        "600410"
+      ],
+      "url": "https://www.reuters.com/article/longbridge/show-idUSNDL2lGh1"
+    },
+    {
+      "id": "lb-news-304789812",
+      "time": "10:26",
+      "level": "B",
+      "source": "CoinLive",
+      "title": "张建平减持，葛卫东坚守，段永平加仓：市场暴跌中的三种选择",
+      "summary": "11 月市场大幅下跌期间，知名个人投资者调整了投资组合。张建平减持光通信和江淮汽车股份，同时增持云南锗业等 AI 硬件股。葛卫东维持兆易创新和沐曦股份的持仓，但其家族未实现利润大幅缩水。段永平增持泡泡玛特，成为第二大股东。这些举动凸显了顶级投资者在市场波动期间的策略转变",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "多元化金属与采矿"
+      ],
+      "relatedStocks": [
+        "002428"
+      ],
+      "url": "https://www.coinlive.com/news/zhang-jianping-reduced-his-holdings-ge-weidong-held-firm-and"
+    },
+    {
+      "id": "lb-news-291062717",
+      "time": "00:38",
+      "level": "B",
+      "source": "CoinLive",
+      "title": "中京电子称，预计 PCB 市场的竞争将会加剧",
+      "summary": "中京电子宣布，随着同行调整策略并增加资源投资，PCB 市场竞争预计将加剧。由于股价波动异常，公司发布了风险提示，累计收盘价偏离超过 20% 已持续两个交易日。中京电子呼吁投资者保持理性，关注风险，并指出短期市场主题受到复杂因素的影响",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002579"
+      ],
+      "url": "https://www.coinlive.com/mobile/hot-news/detail/?id=1122884&language=en-US"
+    },
+    {
+      "id": "lb-news-266122930",
+      "time": "13:41",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股冰雪经济概念午后走强，雪人集团直线涨停，晶雪节能涨超 7%，长白山、天府文旅、大连圣亚、冰山冷热等涨幅居前。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "000530"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3005614"
+    },
+    {
+      "id": "lb-news-298825022",
+      "time": "15:59",
+      "level": "B",
+      "source": "LSEG",
+      "title": "超声电子回应股价异常波动",
+      "summary": "",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "000823"
+      ],
+      "url": "https://www.reuters.com/article/longbridge/show-idUSL4N45501P"
+    },
+    {
+      "id": "lb-news-289149579",
+      "time": "15:10",
+      "level": "B",
+      "source": "同壁财经",
+      "title": "华东重机（002685）：中标宿迁市港口集团有限公司采购项目，中标金额为 2698.00 万元",
+      "summary": "华东重机公告中标宿迁市港口集团有限公司采购项目，金额为 2698 万元。公司主营集装箱装卸设备，2025 年营收 8.04 亿元，净利 0.67 亿元；2026 年一季度营收 5.52 亿元，净利 0.54 亿元，业绩显著回升。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "002685"
+      ],
+      "url": "https://tongbicapital.com/article/detail?id=1173822"
+    },
+    {
+      "id": "lb-news-263449662",
+      "time": "15:50",
+      "level": "B",
+      "source": "智通财经",
+      "title": "有研新材发布前三季度业绩，归母净利润 2.45 亿元，同比增长 114.14%",
+      "summary": "智通财经 APP 讯，有研新材披露 2025 年第三季度报告，公司前三季度实现营收 67.7 亿元，同比增长 0.16%;归母净利润 2.45 亿元，同比增长 114.14%;扣非净利润 1.63 亿元，同比增长 70.62%;基本每股收益 0.290 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "半导体厂商"
+      ],
+      "relatedStocks": [
+        "600206"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1362657.html"
+    },
+    {
+      "id": "lb-news-270444682",
+      "time": "13:17",
+      "level": "B",
+      "source": "华尔街见闻",
+      "title": "",
+      "summary": "A 股机器人概念股异动拉升，首开股份直线涨停，景兴纸业、襄阳轴承、长盛轴承等冲高。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "汽车零部件及设备"
+      ],
+      "relatedStocks": [
+        "000678"
+      ],
+      "url": "https://wallstreetcn.com/livenews/3024712"
+    },
+    {
+      "id": "lb-anomaly-0",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "华鼎股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601113"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-1",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "盛剑科技：60 日新高",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603324"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-2",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "中远海控：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601919"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-3",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "华电国际：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600027"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-4",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "上港集团：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600018"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-5",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "圣泉集团：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "605589"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-6",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "绿地控股：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600606"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-7",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "人民同泰：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "600829"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-8",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "阿拉丁：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "688179"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-9",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "天洋新材：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603330"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-10",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "合富中国：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "603122"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-11",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "博汇股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300839"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-12",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "商络电子：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300975"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-13",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "值得买：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300785"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-14",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "通合科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300491"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-15",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "正海磁材：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300224"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-16",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "弘信电子：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300657"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-17",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "力星股份：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300421"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-18",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "道氏技术：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "300409"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-19",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "兴业证券：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "市场异动"
+      ],
+      "relatedStocks": [
+        "601377"
+      ],
+      "url": ""
+    }
+  ],
+  "refresh": {
+    "tab": "evidence",
+    "snapshotId": "2026-11-27T154621+0800",
+    "updatedAt": "2026-11-27T15:46:21+08:00",
+    "sourceTimestamp": "2026-11-09T02:26:43Z",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "snapshotId": "2026-11-27T154621+0800",
+    "asOf": "2026-11-27T15:46:21+08:00",
+    "tradeDate": "2026-11-27",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-11-27T15:36:18+08:00"
+  },
+  "marketState": {
+    "label": "Neutral & gradually rising",
+    "riskAppetite": 68
+  },
+  "summary": {
+    "highConfidenceThemes": 6,
+    "events30m": 100,
+    "confirmationRate": 0,
+    "credibleEvents": 9
+  },
+  "themes": [
+    {
+      "rank": 1,
+      "name": "电子元件",
+      "score": 95,
+      "change": 9.6,
+      "stage": "加速",
+      "catalyst": "11只样本出现量价或异动信号",
+      "breadth": "11/60",
+      "turnover": 209.2
+    },
+    {
+      "rank": 2,
+      "name": "工业机械",
+      "score": 95,
+      "change": 9.1,
+      "stage": "加速",
+      "catalyst": "9只样本出现量价或异动信号",
+      "breadth": "9/60",
+      "turnover": 117
+    },
+    {
+      "rank": 3,
+      "name": "IT咨询",
+      "score": 95,
+      "change": 9.2,
+      "stage": "加速",
+      "catalyst": "3只样本出现量价或异动信号",
+      "breadth": "3/60",
+      "turnover": 85.2
+    },
+    {
+      "rank": 4,
+      "name": "半导体厂商",
+      "score": 95,
+      "change": 9,
+      "stage": "加速",
+      "catalyst": "4只样本出现量价或异动信号",
+      "breadth": "4/60",
+      "turnover": 75.1
+    },
+    {
+      "rank": 5,
+      "name": "多元化金属与采矿",
+      "score": 95,
+      "change": 8.7,
+      "stage": "加速",
+      "catalyst": "3只样本出现量价或异动信号",
+      "breadth": "3/60",
+      "turnover": 74.8
+    },
+    {
+      "rank": 6,
+      "name": "通信设备",
+      "score": 95,
+      "change": 9,
+      "stage": "加速",
+      "catalyst": "3只样本出现量价或异动信号",
+      "breadth": "3/60",
+      "turnover": 57.4
+    }
+  ],
+  "leadingTheme": {
+    "name": "电子元件",
+    "score": 95,
+    "novelty": 70,
+    "velocity": 100,
+    "confirmation": 167
+  },
+  "sourceHealth": {
+    "healthy": 3,
+    "total": 3,
+    "delayedSources": [],
+    "quoteTimestamp": "2026-11-27T15:00:00+08:00"
+  },
+  "refresh": {
+    "tab": "radar",
+    "snapshotId": "2026-11-27T154621+0800",
+    "updatedAt": "2026-11-27T15:46:21+08:00",
+    "sourceTimestamp": "2026-11-27T15:00:00+08:00",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}

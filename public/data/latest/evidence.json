@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshotId": "2026-11-13T154355+0800",
-    "asOf": "2026-11-13T15:43:55+08:00",
-    "tradeDate": "2026-11-13",
+    "snapshotId": "2026-11-27T154621+0800",
+    "asOf": "2026-11-27T15:46:21+08:00",
+    "tradeDate": "2026-11-27",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-11-13T15:35:33+08:00"
+    "capturedAt": "2026-11-27T15:36:18+08:00"
   },
   "summary": {
     "total": 109,
@@ -17,173 +17,173 @@
   },
   "events": [
     {
-      "id": "lb-news-262143276",
-      "time": "09:33",
+      "id": "lb-news-303881169",
+      "time": "09:38",
       "level": "B",
-      "source": "智通财经",
-      "title": "湖北国资概念延续强势 武汉控股、湖北广电双双 2 连板",
-      "summary": "湖北国资概念延续强势，武汉控股、湖北广电双双 2 连板，理工光科、东湖高新涨超 6%。",
+      "source": "MSN",
+      "title": "九阳股份共识目标价上调38.26%至10.57元人民币",
+      "summary": "九阳股份（深交所：002242）的共识一年期目标价已向上修正 38.26%，达到每股 10.57 元人民币，高于 2026 年 10 月 20 日此前的 7.64 元人民币预期。该综合数据代表了分析师目标的平均值，目前区间介于最低 3.84 元人民币至最高 19.42 元人民币之间。此次更新反映出分析师对公司估值的看法出现了显著的积极转变",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "全市场量价筛选"
+        "家用电器"
       ],
       "relatedStocks": [
-        "000665"
+        "002242"
       ],
-      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6626578"
+      "url": "https://www.msn.com/en-us/money/economy/consensus-price-target-for-joyoung-co-increased-by-38-26-to-cn-10-57/ar-AA2gy9gq?ocid=finance-verthp-feeds"
     },
     {
-      "id": "lb-news-261861581",
-      "time": "18:50",
+      "id": "lb-news-303769978",
+      "time": "22:39",
       "level": "B",
-      "source": "智通财经",
-      "title": "湖北广电：前三季度净亏损 3.88 亿元",
-      "summary": "湖北广电 10 月 20 日发布 2025 年三季报，公司第三季度营业收入 3.14 亿元，同比下降 18.42%；净利润亏损 1.42 亿元。2025 年前三季度营业收入 11.36 亿元，同比下降 13.27%；净利润亏损 3.88 亿元。",
+      "source": "PUBT",
+      "title": "自动系统（ASL）与华胜天成签署三年期供应协议",
+      "summary": "自动系统控股有限公司与其控股股东华胜天成签署了一份为期三年的供应协议，有效期自 2026 年 11 月 1 日至 2029 年 10 月 31 日。该协议涵盖相互的产品销售及服务，取代了此前的协议。年度上限设定为：2027 年至 2028 年每年 2,950 万港元，2026 年剩余时间为 490 万港元，2029 年 1 月至 10 月为 2,460 万港元",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "全市场量价筛选"
+        "IT咨询"
       ],
       "relatedStocks": [
-        "000665"
+        "600410"
       ],
-      "url": "https://m.zhitongcaijing.com/content/contentimmediatelydetail.html?immediately_id=6620345"
+      "url": "https://www.reuters.com/article/longbridge/show-idUSNDL2lGh1"
     },
     {
-      "id": "lb-news-258038114",
-      "time": "16:05",
+      "id": "lb-news-304789812",
+      "time": "10:26",
       "level": "B",
-      "source": "智通财经",
-      "title": "湖北广电收到湖北证监局警示函",
-      "summary": "湖北广电于 2025 年 9 月 18 日收到湖北证监局的警示函，因其全资子公司在 2023 年度存在收入确认不当的情况，导致 2023 年度财务数据披露不准确。该公司此前已于 2025 年 4 月 29 日披露了相关的会计差错更正公告。",
+      "source": "CoinLive",
+      "title": "张建平减持，葛卫东坚守，段永平加仓：市场暴跌中的三种选择",
+      "summary": "11 月市场大幅下跌期间，知名个人投资者调整了投资组合。张建平减持光通信和江淮汽车股份，同时增持云南锗业等 AI 硬件股。葛卫东维持兆易创新和沐曦股份的持仓，但其家族未实现利润大幅缩水。段永平增持泡泡玛特，成为第二大股东。这些举动凸显了顶级投资者在市场波动期间的策略转变",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "全市场量价筛选"
+        "多元化金属与采矿"
       ],
       "relatedStocks": [
-        "000665"
+        "002428"
       ],
-      "url": "https://www.zhitongcaijing.com/content/detail/1347256.html"
+      "url": "https://www.coinlive.com/news/zhang-jianping-reduced-his-holdings-ge-weidong-held-firm-and"
     },
     {
-      "id": "lb-news-266479295",
-      "time": "13:04",
+      "id": "lb-news-291062717",
+      "time": "00:38",
+      "level": "B",
+      "source": "CoinLive",
+      "title": "中京电子称，预计 PCB 市场的竞争将会加剧",
+      "summary": "中京电子宣布，随着同行调整策略并增加资源投资，PCB 市场竞争预计将加剧。由于股价波动异常，公司发布了风险提示，累计收盘价偏离超过 20% 已持续两个交易日。中京电子呼吁投资者保持理性，关注风险，并指出短期市场主题受到复杂因素的影响",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002579"
+      ],
+      "url": "https://www.coinlive.com/mobile/hot-news/detail/?id=1122884&language=en-US"
+    },
+    {
+      "id": "lb-news-266122930",
+      "time": "13:41",
       "level": "B",
       "source": "华尔街见闻",
       "title": "",
-      "summary": "A 股水产养殖板块再度拉升，獐子岛、大湖股份、好当家午后涨停，开创国际、东方海洋、中水渔业此前封板，百洋股份、天马科技等跟涨。",
+      "summary": "A 股冰雪经济概念午后走强，雪人集团直线涨停，晶雪节能涨超 7%，长白山、天府文旅、大连圣亚、冰山冷热等涨幅居前。",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "全市场量价筛选"
+        "工业机械"
       ],
       "relatedStocks": [
-        "600467"
+        "000530"
       ],
-      "url": "https://wallstreetcn.com/livenews/3006953"
+      "url": "https://wallstreetcn.com/livenews/3005614"
     },
     {
-      "id": "lb-news-266102686",
-      "time": "09:28",
+      "id": "lb-news-298825022",
+      "time": "15:59",
+      "level": "B",
+      "source": "LSEG",
+      "title": "超声电子回应股价异常波动",
+      "summary": "",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "000823"
+      ],
+      "url": "https://www.reuters.com/article/longbridge/show-idUSL4N45501P"
+    },
+    {
+      "id": "lb-news-289149579",
+      "time": "15:10",
+      "level": "B",
+      "source": "同壁财经",
+      "title": "华东重机（002685）：中标宿迁市港口集团有限公司采购项目，中标金额为 2698.00 万元",
+      "summary": "华东重机公告中标宿迁市港口集团有限公司采购项目，金额为 2698 万元。公司主营集装箱装卸设备，2025 年营收 8.04 亿元，净利 0.67 亿元；2026 年一季度营收 5.52 亿元，净利 0.54 亿元，业绩显著回升。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "002685"
+      ],
+      "url": "https://tongbicapital.com/article/detail?id=1173822"
+    },
+    {
+      "id": "lb-news-263449662",
+      "time": "15:50",
+      "level": "B",
+      "source": "智通财经",
+      "title": "有研新材发布前三季度业绩，归母净利润 2.45 亿元，同比增长 114.14%",
+      "summary": "智通财经 APP 讯，有研新材披露 2025 年第三季度报告，公司前三季度实现营收 67.7 亿元，同比增长 0.16%;归母净利润 2.45 亿元，同比增长 114.14%;扣非净利润 1.63 亿元，同比增长 70.62%;基本每股收益 0.290 元。",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "半导体厂商"
+      ],
+      "relatedStocks": [
+        "600206"
+      ],
+      "url": "https://www.zhitongcaijing.com/content/detail/1362657.html"
+    },
+    {
+      "id": "lb-news-270444682",
+      "time": "13:17",
       "level": "B",
       "source": "华尔街见闻",
       "title": "",
-      "summary": "水产养殖板块开盘大涨，大湖股份、中水渔业、开创国际、天马科技、东方海洋、好当家等多股竞价涨停。",
+      "summary": "A 股机器人概念股异动拉升，首开股份直线涨停，景兴纸业、襄阳轴承、长盛轴承等冲高。",
       "tags": [
         "新闻"
       ],
       "relatedThemes": [
-        "全市场量价筛选"
+        "汽车零部件及设备"
       ],
       "relatedStocks": [
-        "600467"
+        "000678"
       ],
-      "url": "https://wallstreetcn.com/livenews/3005471"
-    },
-    {
-      "id": "lb-news-263091293",
-      "time": "20:44",
-      "level": "B",
-      "source": "智通财经",
-      "title": "好当家发布前三季度业绩，归母净利润 2703 万元，同比下降 8.45%",
-      "summary": "智通财经 APP 讯，好当家披露 2025 年第三季度报告，公司前三季度实现营收 9.36 亿元，同比下降 3.73%;归母净利润 2703 万元，同比下降 8.45%;扣非净利润 1516 万元，同比增长 149.57%;基本每股收益 0.0185 元。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "全市场量价筛选"
-      ],
-      "relatedStocks": [
-        "600467"
-      ],
-      "url": "https://www.zhitongcaijing.com/content/detail/1361555.html"
-    },
-    {
-      "id": "lb-news-303674649",
-      "time": "12:18",
-      "level": "B",
-      "source": "AASTOCKS News",
-      "title": "A股三大指数午盘跌0.3%-1.2%；医药股上涨；新易盛业绩公布后大跌近8%",
-      "summary": "截至午盘，A 股指数下跌 0.3%-1.2%，上证指数报 3,640 点，成交额超过 1 万亿元人民币。中国人民银行通过逆回购净投放 150 亿元人民币。医药股飙升，羚锐制药和毕得医药涨停。相反，尽管利润增长，但因库存担忧，新易盛暴跌近 8%，而胜宏科技因收益下降大幅下跌。大型银行和保险公司小幅下跌，而比亚迪和宁德时代微涨",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "全市场量价筛选"
-      ],
-      "relatedStocks": [
-        "002172"
-      ],
-      "url": "https://www.aastocks.com/en/stocks/news/aafn-con/NOW.1552108/top-news/AAFN"
-    },
-    {
-      "id": "lb-news-263478784",
-      "time": "17:58",
-      "level": "B",
-      "source": "智通财经",
-      "title": "澳洋健康发布前三季度业绩，归母净利润 4011.37 万元，同比增长 3.71%",
-      "summary": "智通财经 APP 讯，澳洋健康发布 2025 年三季度报告，前三季度，公司实现营业收入 13.6 亿元，同比下降 9.39%。归属于上市公司股东的净利润 4011.37 万元，同比增长 3.71%。归属于上市公司股东的扣除非经常性损益的净利润 3202.85 万元，同比下降 10.61%。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "全市场量价筛选"
-      ],
-      "relatedStocks": [
-        "002172"
-      ],
-      "url": "https://www.zhitongcaijing.com/content/detail/1362852.html"
-    },
-    {
-      "id": "lb-news-256704015",
-      "time": "17:13",
-      "level": "B",
-      "source": "智通财经",
-      "title": "澳洋健康：筹划公司控制权变更事项 股票继续停牌",
-      "summary": "澳洋健康公告称，控股股东澳洋集团正在筹划股份转让，可能导致控股股东及实际控制人变更。公司股票自 2025 年 9 月 9 日起停牌，预计停牌不超过 3 个交易日。",
-      "tags": [
-        "新闻"
-      ],
-      "relatedThemes": [
-        "全市场量价筛选"
-      ],
-      "relatedStocks": [
-        "002172"
-      ],
-      "url": "https://www.zhitongcaijing.com/content/detail/1343645.html"
+      "url": "https://wallstreetcn.com/livenews/3024712"
     },
     {
       "id": "lb-anomaly-0",
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "德才股份：大笔卖出",
+      "title": "华鼎股份：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -192,7 +192,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "605287"
+        "601113"
       ],
       "url": ""
     },
@@ -201,7 +201,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "清溢光电：大笔买入",
+      "title": "盛剑科技：60 日新高",
       "tags": [
         "盘面",
         "异动"
@@ -210,7 +210,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "688138"
+        "603324"
       ],
       "url": ""
     },
@@ -219,7 +219,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "新华百货：大笔卖出",
+      "title": "中远海控：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -228,7 +228,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "600785"
+        "601919"
       ],
       "url": ""
     },
@@ -237,7 +237,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "众智科技：大笔买入",
+      "title": "华电国际：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -246,7 +246,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "301361"
+        "600027"
       ],
       "url": ""
     },
@@ -255,7 +255,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "震裕科技：大笔买入",
+      "title": "上港集团：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -264,7 +264,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300953"
+        "600018"
       ],
       "url": ""
     },
@@ -273,7 +273,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "中际旭创：大笔卖出",
+      "title": "圣泉集团：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -282,7 +282,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300308"
+        "605589"
       ],
       "url": ""
     },
@@ -291,7 +291,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "横河精密：大笔卖出",
+      "title": "绿地控股：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -300,7 +300,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300539"
+        "600606"
       ],
       "url": ""
     },
@@ -309,7 +309,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "迅游科技：大笔买入",
+      "title": "人民同泰：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -318,7 +318,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300467"
+        "600829"
       ],
       "url": ""
     },
@@ -327,7 +327,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "通源石油：大笔买入",
+      "title": "阿拉丁：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -336,7 +336,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300164"
+        "688179"
       ],
       "url": ""
     },
@@ -345,7 +345,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "天华新能：大笔买入",
+      "title": "天洋新材：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -354,7 +354,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300390"
+        "603330"
       ],
       "url": ""
     },
@@ -363,7 +363,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "华策影视：大笔卖出",
+      "title": "合富中国：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -372,7 +372,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "300133"
+        "603122"
       ],
       "url": ""
     },
@@ -381,7 +381,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "泰凌微：大笔卖出",
+      "title": "博汇股份：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -390,7 +390,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "688591"
+        "300839"
       ],
       "url": ""
     },
@@ -399,7 +399,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "浙江世宝：大笔买入",
+      "title": "商络电子：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -408,7 +408,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "002703"
+        "300975"
       ],
       "url": ""
     },
@@ -417,7 +417,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "圣阳股份：大笔买入",
+      "title": "值得买：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -426,7 +426,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "002580"
+        "300785"
       ],
       "url": ""
     },
@@ -435,7 +435,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "ST汇洲：大笔买入",
+      "title": "通合科技：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -444,7 +444,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "002122"
+        "300491"
       ],
       "url": ""
     },
@@ -453,7 +453,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "深圳机场：大笔买入",
+      "title": "正海磁材：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -462,7 +462,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "000089"
+        "300224"
       ],
       "url": ""
     },
@@ -471,7 +471,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "漳州发展：大笔卖出",
+      "title": "弘信电子：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -480,7 +480,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "000753"
+        "300657"
       ],
       "url": ""
     },
@@ -489,7 +489,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "厦门信达：大笔卖出",
+      "title": "力星股份：大笔买入",
       "tags": [
         "盘面",
         "异动"
@@ -498,7 +498,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "000701"
+        "300421"
       ],
       "url": ""
     },
@@ -507,7 +507,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "藏格矿业：大笔买入",
+      "title": "道氏技术：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -516,7 +516,7 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "000408"
+        "300409"
       ],
       "url": ""
     },
@@ -525,7 +525,7 @@
       "time": "14:56",
       "level": "B",
       "source": "Longbridge行情异动",
-      "title": "大胜达：大笔买入",
+      "title": "兴业证券：大笔卖出",
       "tags": [
         "盘面",
         "异动"
@@ -534,16 +534,16 @@
         "市场异动"
       ],
       "relatedStocks": [
-        "603687"
+        "601377"
       ],
       "url": ""
     }
   ],
   "refresh": {
     "tab": "evidence",
-    "snapshotId": "2026-11-13T154355+0800",
-    "updatedAt": "2026-11-13T15:43:55+08:00",
-    "sourceTimestamp": "2026-10-30T04:18:42Z",
+    "snapshotId": "2026-11-27T154621+0800",
+    "updatedAt": "2026-11-27T15:46:21+08:00",
+    "sourceTimestamp": "2026-11-09T02:26:43Z",
     "mode": "real",
     "status": "refreshed"
   }
