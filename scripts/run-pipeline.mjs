@@ -1,3 +1,6 @@
+import { runParallel } from './parallel-accounts.mjs';
+import paperConfig from './paper-accounts.json' with { type:'json' };
+import { sessionsFor, executionBlock, heldTrend, markBenchmark, maxDrawdown, settle, sourceDay } from './session-accounting.mjs';
 import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -67,6 +70,7 @@ const tradeDate = `${shanghaiParts.year}-${shanghaiParts.month}-${shanghaiParts.
 const runTime = `${shanghaiParts.hour}-${shanghaiParts.minute}-${shanghaiParts.second}`;
 const snapshotId = `${tradeDate}T${runTime.replaceAll('-', '')}+0800`;
 const archiveRelative = `snapshots/${tradeDate}/${runTime}`;
+const sessions = providerInput ? sessionsFor(providerInput, tradeDate) : null;
 const archiveRoot = join(dataRoot, archiveRelative);
 const seed = Number(`${shanghaiParts.month}${shanghaiParts.day}${shanghaiParts.hour}`);
 const drift = (seed % 7) - 3;
@@ -92,7 +96,7 @@ function providerQuoteForCode(code) {
 
 function historicalProviderQuoteForCode(code, executionDate) {
   return (providerInput?.historicalExecutionQuotes ?? []).find((quote) => (
-    String(quote.symbol ?? '').split('.')[0] === String(code) && quote.tradeDate === executionDate
+    String(quote.symbol ?? '').split('.')[0] === String(code) && quote.tradeDate === executionDate && sourceDay(quote) === executionDate
   ));
 }
 
@@ -303,48 +307,44 @@ const tradingRules = {
 };
 
 function nextTradingDate(dateText) {
+  if (sessions) return sessions[sessions.indexOf(dateText)+1];
   const date = new Date(`${dateText}T12:00:00+08:00`);
   do { date.setUTCDate(date.getUTCDate() + 1); } while ([0, 6].includes(date.getUTCDay()));
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(date);
 }
 
 function dayDistance(from, to) {
+  if (sessions) {
+    if (!sessions.includes(from)) throw Error('Missing entry session '+from);
+    return sessions.indexOf(to)-sessions.indexOf(from);
+  }
   return Math.max(0, Math.floor((new Date(`${to}T00:00:00+08:00`) - new Date(`${from}T00:00:00+08:00`)) / 86_400_000));
 }
 
 async function loadPreviousPortfolio() {
   const previous = existingHistory
-    .filter((item) => item.asOf < meta.asOf && item.files?.portfolio && item.mode === meta.mode)
+    .filter((item) => item.asOf <= meta.asOf && item.files?.portfolio && item.mode === meta.mode)
     .sort((a, b) => b.asOf.localeCompare(a.asOf))[0];
   if (!previous) return null;
-  try { return JSON.parse(await readFile(join(dataRoot, previous.path, previous.files.portfolio), 'utf8')); } catch { return null; }
+  try {
+    const saved=JSON.parse(await readFile(join(dataRoot, previous.path, previous.files.portfolio), 'utf8'));
+    if (providerInput && previous.tradeDate>paperConfig.afterTradeDate &&
+        (saved.meta?.snapshotId!==previous.snapshotId || saved.experiment?.id!==paperConfig.id))
+      throw Error('Invalid active A/D/E ledger '+previous.snapshotId);
+    return saved;
+  } catch (error) {
+    // Never restart an active experiment from fresh cash on a read failure.
+    if (providerInput && previous.tradeDate>paperConfig.afterTradeDate && !resetModelAccount) throw error;
+    return null;
+  }
 }
 
 async function loadPreviousReview() {
   const previous = existingHistory
-    .filter((item) => item.asOf < meta.asOf && item.mode === meta.mode && item.files?.review)
+    .filter((item) => item.asOf <= meta.asOf && item.mode === meta.mode && item.files?.review)
     .sort((a, b) => b.asOf.localeCompare(a.asOf))[0];
   if (!previous) return null;
   try { return JSON.parse(await readFile(join(dataRoot, previous.path, previous.files.review), 'utf8')); } catch { return null; }
-}
-
-async function loadRecoveredDuePlan(previousPortfolio) {
-  const previousModel = previousPortfolio?.accounts?.find((account) => account.accountId === 'model');
-  const accountedOrderIds = new Set([
-    ...(previousModel?.todayOrders ?? []),
-    ...(previousModel?.recoveredOrders ?? []),
-  ].map((order) => order.id));
-  const history = existingHistory
-    .filter((item) => item.asOf < meta.asOf && item.mode === meta.mode && item.files?.portfolio)
-    .sort((a, b) => a.asOf.localeCompare(b.asOf));
-  for (const item of history) {
-    try {
-      const portfolio = JSON.parse(await readFile(join(dataRoot, item.path, item.files.portfolio), 'utf8'));
-      const plan = portfolio.accounts?.find((account) => account.accountId === 'model')?.nextPlan;
-      if (plan?.executeOn <= tradeDate && !plan.orders.every((order) => accountedOrderIds.has(`O-${plan.executeOn}-${order.code}`))) return plan;
-    } catch {}
-  }
-  return null;
 }
 
 function bootstrapAccount() {
@@ -369,13 +369,14 @@ function bootstrapAccount() {
 
 function commission(amount) { return Math.max(tradingRules.minimumCommission, amount * tradingRules.commissionRate); }
 
-function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
-  const previous = resetModelAccount
+function simulateModelAccount(previousPortfolio, profile) {
+  profile ??= riskAwareRules;
+  const previous = resetModelAccount && !profile.lane
     ? bootstrapAccount()
-    : previousPortfolio?.accounts?.find((account) => account.accountId === 'model') ?? bootstrapAccount();
+    : previousPortfolio?.accounts?.find(account => account.accountId === (profile.accountId ?? 'model')) ?? bootstrapAccount();
   let cash = previous.cash;
   let positions = previous.positions.map((position) => ({ ...position }));
-  let accountingNav = [...previous.nav];
+  let accountingNav = previous.nav.map(p=>providerInput && !p.benchmarkSymbol ? {...p,benchmark:null} : p);
   const sameTradeDateRebuild = previous.nav.at(-1)?.date === tradeDate;
   const todayTrades = sameTradeDateRebuild ? [...(previous.todayTrades ?? [])] : [];
   const todayOrders = sameTradeDateRebuild ? [...(previous.todayOrders ?? [])] : [];
@@ -385,11 +386,11 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
   let historicalMarkWarnings = [];
   const marketClosed = [0, 6].includes(new Date(`${tradeDate}T12:00:00+08:00`).getUTCDay());
 
-  const overduePlan = resetModelAccount ? null : (previous.nextPlan?.executeOn < tradeDate ? previous.nextPlan : recoveredDuePlan?.executeOn < tradeDate ? recoveredDuePlan : null);
-  if (overduePlan) {
+  // Only the most recent account plan is outstanding. Never resurrect older filled plans.
+  const overduePlan = previous.nextPlan?.executeOn < tradeDate ? previous.nextPlan : null;
+  if (overduePlan?.orders.length) {
     const executionDate = overduePlan.executeOn;
-    const weekend = [0, 6].includes(new Date(`${executionDate}T12:00:00+08:00`).getUTCDay());
-    if (weekend) throw new Error(`Recovered plan date ${executionDate} is not a trading day`);
+    if (sessions && !sessions.includes(executionDate)) throw Error('Invalid recovered session '+executionDate);
     for (const plan of overduePlan.orders) {
       const orderId = `O-${executionDate}-${plan.code}`;
       if (recoveredOrders.some((order) => order.id === orderId)) continue;
@@ -418,10 +419,15 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
         recoveredOrders.push(order);
         continue;
       }
+      const block = executionBlock(quote,plan.side,executionDate);
+      if (block) {
+        recoveredOrders.push({...order,status:'SKIPPED',rejectReason:block});
+        continue;
+      }
       const existing = positions.find((item) => item.code === plan.code);
-      if (plan.side === 'SELL' && existing && existing.availableShares > 0) {
+      if (plan.side === 'SELL' && existing && existing.openedAt < executionDate && existing.shares > 0) {
         const price = Number((executionPrice * (1 - tradingRules.slippageRate)).toFixed(2));
-        const shares = existing.availableShares;
+        const shares = existing.shares;
         const amount = shares * price;
         const fee = commission(amount) + amount * tradingRules.stampDutyRateOnSell;
         cash += amount - fee;
@@ -444,17 +450,16 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
     }
     const missingHistoricalMarks = positions.filter((position) => !historicalProviderQuoteForCode(position.code, executionDate));
     historicalMarkWarnings = missingHistoricalMarks.map((position) => ({ code: position.code, executionDate }));
-    const historicalMarketValue = positions.reduce((sum, position) => {
-      const historicalQuote = historicalProviderQuoteForCode(position.code, executionDate);
-      return sum + position.shares * Number(historicalQuote?.last ?? position.lastPrice);
-    }, 0);
-    const historicalTotalAsset = Number((cash + historicalMarketValue).toFixed(2));
-    accountingNav = [...accountingNav.filter((item) => item.date !== executionDate), { date: executionDate, totalAsset: historicalTotalAsset, benchmark: accountingNav.at(-1)?.benchmark ?? 1 }]
-      .sort((a, b) => a.date.localeCompare(b.date));
+    if (!missingHistoricalMarks.length) {
+      const value=positions.reduce((sum,p)=>sum+p.shares*Number(historicalProviderQuoteForCode(p.code,executionDate).last),0);
+      accountingNav=[...accountingNav.filter(p=>p.date!==executionDate),
+        {date:executionDate,totalAsset:+(cash+value).toFixed(2),benchmark:null}].sort((a,b)=>a.date.localeCompare(b.date));
+    }
   }
 
-  const planForToday = previous.nextPlan?.executeOn === tradeDate ? previous.nextPlan : recoveredDuePlan?.executeOn === tradeDate ? recoveredDuePlan : null;
-  if (!marketClosed && planForToday?.executeOn === tradeDate) {
+  const planForToday = previous.nextPlan?.executeOn === tradeDate ? previous.nextPlan : null;
+  for (const p of positions) if (p.openedAt<tradeDate) p.availableShares=p.shares;
+  if (!sameTradeDateRebuild && !marketClosed && planForToday?.executeOn === tradeDate) {
     for (const plan of planForToday.orders) {
       if (obsoletePortfolioRiskExit(plan)) {
         todayOrders.push({ id: `O-${tradeDate}-${plan.code}`, createdAt: meta.asOf, code: plan.code, name: plan.name, side: plan.side, status: 'SKIPPED', targetWeight: plan.targetWeight, reason: plan.reason, rejectReason: 'risk-aware-trend-v0.8.0 已取消回撤触发的强制清仓' });
@@ -467,8 +472,10 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
       }
       const order = { id: `O-${tradeDate}-${plan.code}`, createdAt: meta.asOf, code: plan.code, name: plan.name, side: plan.side, status: 'PENDING', targetWeight: plan.targetWeight, reason: plan.reason };
       const executionPrice = Number(quote.open);
-      if (!Number.isFinite(executionPrice) || executionPrice <= 0) {
-        order.status = 'SKIPPED'; order.rejectReason = '缺少下一交易日开盘价，不能以收盘价替代成交价'; todayOrders.push(order); continue;
+      const block = providerInput && executionBlock(quote,plan.side,tradeDate);
+      if (block || !(executionPrice>0)) {
+        todayOrders.push({...order,status:'SKIPPED',rejectReason:block||'无效开盘价'});
+        continue;
       }
       if (plan.side === 'BUY') {
         if (plan.strategyId !== riskAwareRules.strategyId) {
@@ -478,10 +485,17 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
         if (!executionGate.allowed) {
           order.status = 'SKIPPED'; order.rejectReason = executionGate.reason; order.openGapPct = executionGate.gapPct ?? null; todayOrders.push(order); continue;
         }
-        const referenceAsset = cash + positions.reduce((sum, item) => sum + item.shares * item.lastPrice, 0);
+        // Price the portfolio at the open, never at the same day's close.
+        const invested = positions.reduce((sum,p)=>sum+p.shares*(Number(providerQuoteForCode(p.code)?.open)||p.lastPrice),0);
+        const referenceAsset = cash + invested;
+        if (invested + referenceAsset*plan.targetWeight > referenceAsset*tradingRules.maxTotalPosition) {
+          todayOrders.push({...order,status:'SKIPPED',rejectReason:'执行后超过组合上限'});
+          continue;
+        }
         const price = Number((executionPrice * (1 + tradingRules.slippageRate)).toFixed(2));
         const existing = positions.find((item) => item.code === plan.code);
-        const currentThemeExposure = themeExposure(positions, plan.theme);
+        const currentThemeExposure = positions.filter(p=>p.theme===plan.theme)
+          .reduce((sum,p)=>sum+p.shares*(Number(providerQuoteForCode(p.code)?.open)||p.lastPrice),0);
         if (currentThemeExposure + referenceAsset * plan.targetWeight > referenceAsset * tradingRules.maxThemePosition) {
           order.status = 'SKIPPED'; order.rejectReason = '执行后将超过12%行业仓位上限'; todayOrders.push(order); continue;
         }
@@ -512,12 +526,14 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
     }
   }
 
-  const riskAwareByCode = new Map((candidates.lists?.riskAware?.stocks ?? []).map((stock) => [stock.code, stock]));
-  const trendByCode = new Map((providerInput?.trendCandidates ?? []).map((stock) => [stock.symbol.split('.')[0], stock]));
+  const trendByCode = new Map();
   positions = positions.map((position) => {
     const quote = providerQuoteForCode(position.code);
     const lastPrice = Number(quote?.last) || position.lastPrice;
-    const riskCandidate = riskAwareByCode.get(position.code);
+    if (providerInput && (sourceDay(quote)!==tradeDate || !(quote.last>0 && quote.prevClose>0)))
+      throw Error('Missing holding quote '+position.code);
+    const riskCandidate = providerInput ? heldTrend(providerInput,position.code,tradeDate) : null;
+    if (riskCandidate) trendByCode.set(position.code,riskCandidate);
     const maxPrice = Math.max(Number(position.maxPrice ?? position.lastPrice ?? lastPrice), lastPrice);
     const gainFromCostPct = (maxPrice / Number(position.costPrice) - 1) * 100;
     const trailingStop = gainFromCostPct >= riskAwareRules.trailingActivationPct && Number.isFinite(Number(riskCandidate?.atr20Pct ?? position.atr20Pct))
@@ -525,7 +541,7 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
       : 0;
     const stopLoss = Number(Math.max(Number(position.stopLoss ?? 0), trailingStop).toFixed(2));
     const dailyBasePrice = position.openedAt === tradeDate
-      ? position.costPrice
+      ? todayTrades.find(t=>t.side==='BUY' && t.code===position.code)?.price ?? position.costPrice
       : Number(quote?.prevClose) || position.lastPrice;
     const dailyPnl = Number((position.shares * (lastPrice - dailyBasePrice)).toFixed(2));
     return { ...position, lastPrice, maxPrice, stopLoss, dailyBasePrice, dailyPnl, dailyReturnPct: Number(((lastPrice / dailyBasePrice - 1) * 100).toFixed(2)), availableShares: position.openedAt < tradeDate ? position.shares : position.availableShares, holdingDays: dayDistance(position.openedAt, tradeDate), marketValue: Number((position.shares * lastPrice).toFixed(2)), unrealizedPnl: Number((position.shares * (lastPrice - position.costPrice)).toFixed(2)), returnPct: Number(((lastPrice / position.costPrice - 1) * 100).toFixed(2)) };
@@ -534,19 +550,21 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
   const totalAsset = Number((cash + marketValue).toFixed(2));
   const previousAsset = accountingNav.filter((item) => item.date < tradeDate).at(-1)?.totalAsset ?? previous.initialCapital;
   const positionDailyPnl = Number(positions.reduce((sum, position) => sum + position.dailyPnl, 0).toFixed(2));
-  const nav = [...accountingNav.filter((item) => item.date !== tradeDate), { date: tradeDate, totalAsset, benchmark: Number((1 + (seed % 9 - 3) / 1000).toFixed(4)) }].slice(-120);
-  const peak = Math.max(...nav.map((item) => item.totalAsset));
+  const benchmark = providerInput ? markBenchmark(accountingNav,providerInput.marketRegime,tradeDate) : {benchmark:null};
+  const nav = [...accountingNav.filter(p=>p.date!==tradeDate),{date:tradeDate,totalAsset,...benchmark}];
+  const peak = Math.max(previous.initialCapital,...nav.map(p=>p.totalAsset));
   const drawdownPct = Number(((totalAsset / peak - 1) * 100).toFixed(2));
   const dailyReturnPct = Number(((totalAsset / previousAsset - 1) * 100).toFixed(2));
   const riskState = portfolioRiskState({ drawdownPct, dailyReturnPct });
-  const realizedHistory = [...previous.tradeHistory, ...newRecoveredTrades, ...todayTrades]
-    .filter((trade, index, all) => all.findIndex((item) => item.id === trade.id) === index);
+  const realizedHistory = [...new Map([...previous.tradeHistory, ...newRecoveredTrades, ...todayTrades]
+    .map(trade=>[trade.id,trade])).values()];
   const winningTrades = realizedHistory.filter((trade) => trade.realizedPnl > 0).length;
   const closedTrades = realizedHistory.filter((trade) => trade.realizedPnl != null).length;
   const exitDecisions = positions.map((position) => {
     if (position.lastPrice <= position.stopLoss) return { position, reason: '触发风险感知止损' };
-    if (position.holdingDays >= riskAwareRules.maxHoldingDays) return { position, reason: '达到10日最大持有周期' };
-    if (position.holdingDays >= riskAwareRules.timeStopDays && position.returnPct < riskAwareRules.timeStopMinReturnPct) return { position, reason: '持有5日仍未达到2%，触发时间止损' };
+    if (position.holdingDays >= profile.maxHoldingDays) return { position, reason: `达到${profile.maxHoldingDays}日最大持有周期` };
+    if (profile.timeStopDays != null && position.holdingDays >= profile.timeStopDays && position.returnPct < riskAwareRules.timeStopMinReturnPct)
+      return { position, reason: `持有${profile.timeStopDays}日仍未达到${riskAwareRules.timeStopMinReturnPct}%，触发时间止损` };
     const trend = trendByCode.get(position.code);
     if (trend && position.holdingDays >= tradingRules.minHoldingDays && !(Number(trend.last) > Number(trend.ma20) && Number(trend.ma20) > Number(trend.ma60))) return { position, reason: '价格或均线结构跌破趋势退出门槛' };
     return null;
@@ -566,65 +584,30 @@ function simulateModelAccount(previousPortfolio, recoveredDuePlan) {
       if (remainingCapacity < targetValue || themeValue + targetValue > referenceAsset * tradingRules.maxThemePosition) return [];
       remainingCapacity -= targetValue;
       const distance = stopDistancePct(stock.atr20Pct);
-      return [{ code: stock.code, name: stock.name, theme: stock.theme, side: 'BUY', strategyId: riskAwareRules.strategyId, targetWeight: weight, priority: exitOrders.length + index + 1, signalClose: stock.price, atr20Pct: stock.atr20Pct, stopDistancePct: distance, stopLoss: Number((stock.price * (1 - distance / 100)).toFixed(2)), minOpenGapPct: riskAwareRules.minOpenGapPct, maxOpenGapPct: riskAwareRules.maxOpenGapPct, maxOpenMove: riskAwareRules.maxOpenGapPct, reason: stock.reason, cancelIf: '开盘跳空超出-2%—2%、市场状态转弱、停牌或价格无效' }];
+      return [{ code: stock.code, name: stock.name, theme: stock.theme, side: 'BUY', strategyId: riskAwareRules.strategyId, targetWeight: weight, priority: exitOrders.length + index + 1, signalClose: stock.price, atr20Pct: stock.atr20Pct, stopDistancePct: distance, stopLoss: Number((stock.price * (1 - distance / 100)).toFixed(2)), minOpenGapPct: riskAwareRules.minOpenGapPct, maxOpenGapPct: riskAwareRules.maxOpenGapPct, maxOpenMove: riskAwareRules.maxOpenGapPct, reason: stock.reason, cancelIf: '开盘跳空超出-2%—2%、停牌或价格无效' }];
     });
   const nextPlan = {
     generatedAt: meta.asOf, executeOn: nextTradingDate(tradeDate), status: 'READY',
     orders: [...exitOrders, ...buyOrders],
   };
-  const tradeHistory = [...previous.tradeHistory, ...newRecoveredTrades, ...todayTrades]
-    .filter((trade, index, all) => all.findIndex((item) => item.id === trade.id) === index)
-    .slice(-200);
-  return { ...previous, strategyId: riskAwareRules.strategyId, accountReset: resetModelAccount ? { resetAt: meta.asOf, reason: '用户请求初始化模型账户；此前模型仓位、订单、成交和净值不参与本轮账户核算' } : previous.accountReset ?? null, accountingWarnings: historicalMarkWarnings.length ? [{ type: 'MISSING_HISTORICAL_MARK', codes: historicalMarkWarnings.map((warning) => warning.code), handling: '相关历史净值以既有持仓标记暂估，信号结算保持待处理；不阻断当前已验证市场批次发布' }] : [], riskState, cash: Number(cash.toFixed(2)), positions, recoveredOrders, recoveredTrades, todayOrders, todayTrades, tradeHistory, nav, nextPlan, summary: { totalAsset, cash: Number(cash.toFixed(2)), marketValue: Number(marketValue.toFixed(2)), dailyPnl: Number((totalAsset - previousAsset).toFixed(2)), dailyReturnPct, positionDailyPnl, cumulativePnl: Number((totalAsset - previous.initialCapital).toFixed(2)), cumulativeReturn: Number(((totalAsset / previous.initialCapital - 1) * 100).toFixed(2)), positionRate: Number((marketValue / totalAsset * 100).toFixed(1)), maxDrawdown: drawdownPct, winRate: closedTrades ? Number((winningTrades / closedTrades * 100).toFixed(1)) : 0 }, marketClosed };
+  const tradeHistory = profile.lane ? realizedHistory : realizedHistory.slice(-200);
+  return { ...previous, strategyId: riskAwareRules.strategyId, accountReset: resetModelAccount ? { resetAt: meta.asOf, reason: '用户请求初始化模型账户；此前模型仓位、订单、成交和净值不参与本轮账户核算' } : previous.accountReset ?? null, accountingWarnings: historicalMarkWarnings.length ? [{ type: 'MISSING_HISTORICAL_MARK', codes: historicalMarkWarnings.map((warning) => warning.code), handling: '缺失日期净值未估算，信号结算保持待处理；不阻断当前已验证市场批次发布' }] : [], riskState, cash: Number(cash.toFixed(2)), positions, recoveredOrders, recoveredTrades, todayOrders, todayTrades, tradeHistory, nav, nextPlan, summary: { totalAsset, cash: Number(cash.toFixed(2)), marketValue: Number(marketValue.toFixed(2)), dailyPnl: Number((totalAsset - previousAsset).toFixed(2)), dailyReturnPct, positionDailyPnl, cumulativePnl: Number((totalAsset - previous.initialCapital).toFixed(2)), cumulativeReturn: Number(((totalAsset / previous.initialCapital - 1) * 100).toFixed(2)), positionRate: Number((marketValue / totalAsset * 100).toFixed(1)), currentDrawdown: drawdownPct, maxDrawdown: maxDrawdown(nav,previous.initialCapital), winRate: closedTrades ? Number((winningTrades / closedTrades * 100).toFixed(1)) : 0 }, marketClosed };
 }
 
 const previousPortfolio = await loadPreviousPortfolio();
 const previousReview = await loadPreviousReview();
-const recoveredDuePlan = resetModelAccount ? null : await loadRecoveredDuePlan(previousPortfolio);
-const modelAccount = simulateModelAccount(previousPortfolio, recoveredDuePlan);
-const assistedAccount = previousPortfolio?.accounts?.find((account) => account.accountId === 'assisted') ?? { accountId: 'assisted', name: '人工增强账户', type: 'ASSISTED', enabled: false, status: 'READY_FOR_MANUAL_INPUT', initialCapital: tradingRules.initialCapital, summary: { totalAsset: tradingRules.initialCapital, cash: tradingRules.initialCapital, marketValue: 0, cumulativePnl: 0, cumulativeReturn: 0, positionRate: 0, maxDrawdown: 0, winRate: 0 }, positions: [], todayOrders: [], todayTrades: [], tradeHistory: [], nav: [{ date: tradeDate, totalAsset: tradingRules.initialCapital, benchmark: 1 }], nextPlan: null };
-const portfolio = { meta, rules: tradingRules, accounts: [modelAccount, assistedAccount], comparison: { modelReturn: modelAccount.summary.cumulativeReturn, assistedReturn: assistedAccount.summary.cumulativeReturn, benchmarkReturn: Number(((modelAccount.nav.at(-1)?.benchmark ?? 1) - 1) * 100) } };
-
-function tradingDaysElapsed(startDate, endDate) {
-  const cursor = new Date(`${startDate}T12:00:00+08:00`);
-  const end = new Date(`${endDate}T12:00:00+08:00`);
-  let days = 0;
-  while (cursor < end) {
-    cursor.setUTCDate(cursor.getUTCDate() + 1);
-    if (![0, 6].includes(cursor.getUTCDay())) days += 1;
-  }
-  return days;
-}
+const parallel = providerInput && tradeDate > paperConfig.afterTradeDate
+  ? runParallel(previousPortfolio, meta, simulateModelAccount, resetModelAccount)
+  : null;
+const models = parallel?.models ?? [simulateModelAccount(previousPortfolio)];
+const modelAccount = models[0];
+const assistedAccount = previousPortfolio?.accounts?.find((account) => account.accountId === 'assisted') ?? { accountId: 'assisted', name: '人工增强账户', type: 'ASSISTED', enabled: false, status: 'READY_FOR_MANUAL_INPUT', initialCapital: tradingRules.initialCapital, summary: { totalAsset: tradingRules.initialCapital, cash: tradingRules.initialCapital, marketValue: 0, cumulativePnl: 0, cumulativeReturn: 0, positionRate: 0, maxDrawdown: 0, winRate: 0 }, positions: [], todayOrders: [], todayTrades: [], tradeHistory: [], nav: [{ date: tradeDate, totalAsset: tradingRules.initialCapital, benchmark: null }], nextPlan: null };
+const portfolio = { meta, rules: tradingRules, experiment: parallel?.experiment, accounts: [...models, assistedAccount], comparison: { modelReturn: modelAccount.summary.cumulativeReturn, assistedReturn: assistedAccount.summary.cumulativeReturn, benchmarkReturn: providerInput ? (modelAccount.nav.at(-1).benchmark-1)*100 : null, benchmarkStart: modelAccount.nav.at(-1)?.benchmarkStart } };
 
 function buildDailySignalReview() {
   const previous = Array.isArray(previousReview?.dailySignalReview?.signals) ? previousReview.dailySignalReview.signals : [];
-  const signals = previous.map((signal) => ({ ...signal }));
-  for (const signal of signals) {
-    const elapsed = tradingDaysElapsed(signal.signalDate, tradeDate);
-    const quote = providerQuoteForCode(signal.code);
-    signal.tradingDaysElapsed = elapsed;
-    if (elapsed < 1) continue;
-    if (!quote || !Number.isFinite(Number(quote.open)) || !Number.isFinite(Number(quote.last))) {
-      signal.status = 'PENDING_MISSING_QUOTE';
-      signal.missingReason = '本日收盘批次未提供该信号标的的精确报价';
-      continue;
-    }
-    if (!signal.entryPrice) {
-      signal.entryPrice = Number(quote.open);
-      signal.entryTimestamp = quote.timestamp;
-      signal.entryRule = 'next-trading-session-open';
-    }
-    const close = Number(quote.last);
-    if (elapsed >= 1 && signal.oneDayReturn == null) {
-      signal.oneDayReturn = Number(((close / signal.entryPrice - 1) * 100).toFixed(2));
-      signal.oneDayCloseTimestamp = quote.timestamp;
-    }
-    if (elapsed >= 3 && signal.threeDayReturn == null) {
-      signal.threeDayReturn = Number(((close / signal.entryPrice - 1) * 100).toFixed(2));
-      signal.threeDayCloseTimestamp = quote.timestamp;
-    }
-    signal.status = elapsed >= 3 && signal.threeDayReturn != null ? 'SETTLED_3D' : 'SETTLED_1D';
-  }
+  const signals = previous.map(signal=>settle(signal,sessions,tradeDate,(code,due)=>
+    due===tradeDate ? providerQuoteForCode(code) : historicalProviderQuoteForCode(code,due)));
   const current = [
     ...(candidates.lists?.riskAware?.stocks ?? []).map((stock) => ({ ...stock, signalType: 'risk-aware-trend' })),
     ...(candidates.lists?.pullback?.stocks ?? []).map((stock) => ({ ...stock, signalType: 'pullback' })),

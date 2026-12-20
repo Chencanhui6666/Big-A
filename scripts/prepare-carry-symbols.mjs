@@ -1,6 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import calendar from './cn-sessions.json' with {type:'json'};
+import {settle} from './session-accounting.mjs';
 
 const projectRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataRoot = join(projectRoot, 'public', 'data');
@@ -28,16 +30,29 @@ const add = (code, source) => {
   previous.add(source); symbols.set(normalized, previous);
 };
 
-const model = portfolio?.accounts?.find((account) => account.accountId === 'model');
-for (const position of model?.positions ?? []) add(position.code, 'open-position');
-for (const order of model?.nextPlan?.orders ?? []) add(order.code, 'next-session-plan');
+const models = portfolio?.accounts?.filter(account=>account.enabled && account.type==='MODEL') ?? [];
+const historical = new Map();
+function request(code,date) {
+  if (date && date<=manifest.tradeDate) historical.set(code+date,{code,tradeDate:date});
+}
+for (const model of models) {
+  for (const position of model.positions ?? []) add(position.code, 'open-position');
+  for (const order of model.nextPlan?.orders ?? []) add(order.code, 'next-session-plan');
+}
 for (const signal of review?.dailySignalReview?.signals ?? []) {
-  if (signal.status?.startsWith('PENDING') || signal.threeDayReturn == null) add(signal.code, 'signal-settlement');
+  if (signal.status?.startsWith('PENDING') || signal.threeDayReturn==null) add(signal.code,'signal-settlement');
+  const checked=settle(signal,calendar.sessions,manifest.tradeDate,()=>null);
+  const start=calendar.sessions.indexOf(signal.signalDate);
+  if (start<0) continue;
+  if (checked.oneDayReturn==null) request(signal.code,calendar.sessions[start+1]);
+  if (checked.threeDayReturn==null) request(signal.code,calendar.sessions[start+3]);
+  if (checked.tradingDaysElapsed<3 && checked.threeDayReturn==null) add(signal.code,'signal-settlement');
 }
 
 console.log(JSON.stringify({
   generatedAt: new Date().toISOString(),
   latestSnapshotId: manifest.snapshotId,
   symbols: [...symbols].sort(([a], [b]) => a.localeCompare(b)).map(([code, sources]) => ({ code, sources: [...sources].sort() })),
-  instructions: 'Fetch exact Longbridge quote records for every code, preserve provider timestamps, and place them in provider-data/longbridge-latest.json as carryQuotes before running pipeline:real.',
+  historicalExecutionQuotes:[...historical.values()],
+  instructions: 'Fetch timestamped Longbridge carryQuotes for every symbol. Include current adjusted ma20, ma60 and atr20Pct for positions and planned buys even outside the shortlist. Supply exact historicalExecutionQuotes for overdue date/code pairs when available, including gaps since the last batch. Include tradeStatus, prevClose, volume and exchange limitUp/limitDown when available. Supply tradingDays from Longbridge CN covering signal history through the next session beyond the bundled calendar.',
 }, null, 2));

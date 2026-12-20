@@ -1,0 +1,11 @@
+{
+  "id": "ADE-2026-12-20",
+  "anchor": "2026-12-18T212004+0800",
+  "afterTradeDate": "2026-12-18",
+  "initialCapital": 1000000,
+  "profiles": [
+    { "accountId": "model", "lane": "A", "name": "基准", "timeStopDays": 5, "maxHoldingDays": 10 },
+    { "accountId": "model-D", "lane": "D", "name": "延长持有", "timeStopDays": 5, "maxHoldingDays": 15 },
+    { "accountId": "model-E", "lane": "E", "name": "趋势跟随", "timeStopDays": null, "maxHoldingDays": 20 }
+  ]
+}
