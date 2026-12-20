@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshotId": "2026-12-04T154621+0800",
-    "asOf": "2026-12-04T15:46:21+08:00",
-    "tradeDate": "2026-12-04",
+    "snapshotId": "2026-12-18T212004+0800",
+    "asOf": "2026-12-18T21:20:04+08:00",
+    "tradeDate": "2026-12-18",
     "modelVersion": "risk-aware-trend-v0.8.0",
     "status": "complete",
     "mode": "real",
     "provider": "longbridge",
-    "capturedAt": "2026-12-06T23:35:38+08:00"
+    "capturedAt": "2026-12-20T20:38:01+08:00"
   },
   "rules": {
     "initialCapital": 1000000,
@@ -115,11 +115,21 @@
           "date": "2026-12-04",
           "totalAsset": 1000000,
           "benchmark": 1.001
+        },
+        {
+          "date": "2026-12-07",
+          "totalAsset": 1000000,
+          "benchmark": 1.001
+        },
+        {
+          "date": "2026-12-18",
+          "totalAsset": 1000000,
+          "benchmark": 1.003
         }
       ],
       "nextPlan": {
-        "generatedAt": "2026-12-04T15:46:21+08:00",
-        "executeOn": "2026-12-07",
+        "generatedAt": "2026-12-18T21:20:04+08:00",
+        "executeOn": "2026-12-21",
         "status": "READY",
         "orders": []
       },
@@ -423,13 +433,13 @@
   "comparison": {
     "modelReturn": 0,
     "assistedReturn": 0,
-    "benchmarkReturn": 0.09999999999998899
+    "benchmarkReturn": 0.29999999999998916
   },
   "refresh": {
     "tab": "portfolio",
-    "snapshotId": "2026-12-04T154621+0800",
-    "updatedAt": "2026-12-04T15:46:21+08:00",
-    "sourceTimestamp": "2026-12-04T15:46:21+08:00",
+    "snapshotId": "2026-12-18T212004+0800",
+    "updatedAt": "2026-12-18T21:20:04+08:00",
+    "sourceTimestamp": "2026-12-18T21:20:04+08:00",
     "mode": "real",
     "status": "refreshed"
   }

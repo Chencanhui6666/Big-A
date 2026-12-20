@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "snapshotId": "2026-12-18T212004+0800",
+    "asOf": "2026-12-18T21:20:04+08:00",
+    "tradeDate": "2026-12-18",
+    "modelVersion": "risk-aware-trend-v0.8.0",
+    "status": "complete",
+    "mode": "real",
+    "provider": "longbridge",
+    "capturedAt": "2026-12-20T20:38:01+08:00"
+  },
+  "summary": {
+    "total": 112,
+    "official": 0,
+    "confirmed": 12,
+    "duplicateRate": 0
+  },
+  "events": [
+    {
+      "id": "lb-news-309147028",
+      "time": "14:28",
+      "level": "B",
+      "source": "Yicai",
+      "title": "消息称中兴通讯启动终端业务重组",
+      "summary": "消息称中兴通讯启动终端业务重组",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "通信设备"
+      ],
+      "relatedStocks": [
+        "000063"
+      ],
+      "url": "https://longbridge.com/news/309147028"
+    },
+    {
+      "id": "lb-news-309140121",
+      "time": "13:16",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "摩根大通：诺禾致源移出1260H清单或预示地缘政治风险缓和，利好中国CXO板块情绪",
+      "summary": "摩根大通：诺禾致源移出1260H清单或预示地缘政治风险缓和，利好中国CX",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "生命科学工具与服务"
+      ],
+      "relatedStocks": [
+        "603259"
+      ],
+      "url": "https://longbridge.com/news/309140121"
+    },
+    {
+      "id": "lb-news-309139200",
+      "time": "13:07",
+      "level": "B",
+      "source": "LSEG",
+      "title": "市场聚焦——立讯精密增持精密组件制造子公司股份，股价上涨",
+      "summary": "市场聚焦——立讯精密增持精密组件制造子公司股份，股价上涨",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002475"
+      ],
+      "url": "https://longbridge.com/news/309139200"
+    },
+    {
+      "id": "lb-news-309112587",
+      "time": "08:09",
+      "level": "B",
+      "source": "MorningStar",
+      "title": "药明康德连续第二年在CDP气候变化与水安全评级中荣获“双A”评分",
+      "summary": "药明康德连续第二年在CDP气候变化与水安全评级中荣获“双A”评分",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "生命科学工具与服务"
+      ],
+      "relatedStocks": [
+        "603259"
+      ],
+      "url": "https://longbridge.com/news/309112587"
+    },
+    {
+      "id": "lb-news-309069841",
+      "time": "22:54",
+      "level": "B",
+      "source": "PUBT",
+      "title": "立讯精密同意以9.9987亿元人民币收购盐城立铠5.0923%股权",
+      "summary": "立讯精密同意以9.9987亿元人民币收购盐城立铠5.0923%股权",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002475"
+      ],
+      "url": "https://longbridge.com/news/309069841"
+    },
+    {
+      "id": "lb-news-309004772",
+      "time": "12:13",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "紫金矿业周三回购A股 涉及金额2463.6万元人民币",
+      "summary": "紫金矿业周三回购A股 涉及金额2463.6万元人民币",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "多元化金属与采矿"
+      ],
+      "relatedStocks": [
+        "601899"
+      ],
+      "url": "https://longbridge.com/news/309004772"
+    },
+    {
+      "id": "lb-news-308969574",
+      "time": "02:31",
+      "level": "B",
+      "source": "Tip Ranks",
+      "title": "中兴通讯宣布以每股17.87港元有条件发行147,944,377股H股",
+      "summary": "中兴通讯宣布以每股17.87港元有条件发行147,944,377股H股",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "通信设备"
+      ],
+      "relatedStocks": [
+        "000063"
+      ],
+      "url": "https://longbridge.com/news/308969574"
+    },
+    {
+      "id": "lb-news-308780577",
+      "time": "17:17",
+      "level": "B",
+      "source": "PUBT",
+      "title": "紫金矿业向港交所提交翌日披露报表，报告股份回购情况",
+      "summary": "紫金矿业向港交所提交翌日披露报表，报告股份回购情况",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "多元化金属与采矿"
+      ],
+      "relatedStocks": [
+        "601899"
+      ],
+      "url": "https://longbridge.com/news/308780577"
+    },
+    {
+      "id": "lb-news-308758354",
+      "time": "14:12",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "里昂证券：随着国内销售复苏及海外里程碑推进，中国创新药牛市格局初现",
+      "summary": "里昂证券：随着国内销售复苏及海外里程碑推进，中国创新药牛市格局初现",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "生命科学工具与服务"
+      ],
+      "relatedStocks": [
+        "603259"
+      ],
+      "url": "https://longbridge.com/news/308758354"
+    },
+    {
+      "id": "lb-news-308674987",
+      "time": "20:47",
+      "level": "B",
+      "source": "Yicai",
+      "title": "因关键应用拒绝授权，字节跳动旗下努比亚将停用 AI 智能体服务",
+      "summary": "因关键应用拒绝授权，字节跳动旗下努比亚将停用 AI 智能体服务",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "通信设备"
+      ],
+      "relatedStocks": [
+        "000063"
+      ],
+      "url": "https://longbridge.com/news/308674987"
+    },
+    {
+      "id": "lb-news-308648577",
+      "time": "17:05",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "里昂证券称中国互联网、汽车和科技板块明年将由盈利驱动；首选阿里巴巴-W、腾讯、联想集团、立讯精密",
+      "summary": "里昂证券称中国互联网、汽车和科技板块明年将由盈利驱动；首选阿里巴巴-W、",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002475"
+      ],
+      "url": "https://longbridge.com/news/308648577"
+    },
+    {
+      "id": "lb-news-308647253",
+      "time": "16:55",
+      "level": "B",
+      "source": "AASTOCKS News",
+      "title": "大摩对大中华区材料股H股的评级及目标价（表）",
+      "summary": "大摩对大中华区材料股H股的评级及目标价（表）",
+      "tags": [
+        "新闻"
+      ],
+      "relatedThemes": [
+        "多元化金属与采矿"
+      ],
+      "relatedStocks": [
+        "601899"
+      ],
+      "url": "https://longbridge.com/news/308647253"
+    },
+    {
+      "id": "lb-anomaly-0",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "统联精密：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "688210"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-1",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "三祥新材：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "特种化学品"
+      ],
+      "relatedStocks": [
+        "603663"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-2",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "凤凰光学：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "电子设备及服务"
+      ],
+      "relatedStocks": [
+        "600071"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-3",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "翠微股份：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "交易及支付服务"
+      ],
+      "relatedStocks": [
+        "603123"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-4",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "贵州燃气：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "燃气公司"
+      ],
+      "relatedStocks": [
+        "600903"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-5",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "洛阳钼业：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "多元化金属与采矿"
+      ],
+      "relatedStocks": [
+        "603993"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-6",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "逸豪新材：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "301176"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-7",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "震裕科技：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "300953"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-8",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "上海艾录：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "包装"
+      ],
+      "relatedStocks": [
+        "301062"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-9",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "必创科技：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "电子设备及服务"
+      ],
+      "relatedStocks": [
+        "300667"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-10",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "名家汇：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "工程承包商"
+      ],
+      "relatedStocks": [
+        "300506"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-11",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "汇川技术：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "工业机械"
+      ],
+      "relatedStocks": [
+        "300124"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-12",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "顺控发展：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "水务公司"
+      ],
+      "relatedStocks": [
+        "003039"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-13",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "天齐锂业：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "特种化学品"
+      ],
+      "relatedStocks": [
+        "002466"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-14",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "特一药业：大笔卖出",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "制药"
+      ],
+      "relatedStocks": [
+        "002728"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-15",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "广田集团：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "工程承包商"
+      ],
+      "relatedStocks": [
+        "002482"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-16",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "领益智造：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "电子元件"
+      ],
+      "relatedStocks": [
+        "002600"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-17",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "老板电器：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "家用电器"
+      ],
+      "relatedStocks": [
+        "002508"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-18",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "新和成：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "特种化学品"
+      ],
+      "relatedStocks": [
+        "002001"
+      ],
+      "url": ""
+    },
+    {
+      "id": "lb-anomaly-19",
+      "time": "14:56",
+      "level": "B",
+      "source": "Longbridge行情异动",
+      "title": "三维通信：大笔买入",
+      "tags": [
+        "盘面",
+        "异动"
+      ],
+      "relatedThemes": [
+        "媒体"
+      ],
+      "relatedStocks": [
+        "002115"
+      ],
+      "url": ""
+    }
+  ],
+  "refresh": {
+    "tab": "evidence",
+    "snapshotId": "2026-12-18T212004+0800",
+    "updatedAt": "2026-12-18T21:20:04+08:00",
+    "sourceTimestamp": "2026-12-18T06:28:11Z",
+    "mode": "real",
+    "status": "refreshed"
+  }
+}
